@@ -1,0 +1,1001 @@
+Customer_ID,Product,Category,Quantity,Unit_Price,Total_Amount,Payment_Method,City,Purchase_Date
+CUST0164,Smartphone,Electronics,1,1618,1618,UPI,Los Angeles,2023-04-25
+CUST0036,Smartphone,Electronics,3,1616,4848,Cash on Delivery,New York,2023-10-30
+CUST0109,Laptop,Electronics,1,291,291,Debit Card,Los Angeles,2023-09-16
+CUST0155,Laptop,Electronics,3,507,1521,Cash on Delivery,Houston,2023-04-23
+CUST0115,Camera,Electronics,1,1654,1654,Debit Card,Houston,2023-06-24
+CUST0072,Headphones,Accessories,1,1663,1663,UPI,New York,2023-02-17
+CUST0098,Smartphone,Electronics,2,1835,3670,UPI,Phoenix,2023-05-16
+CUST0012,Monitor,Electronics,3,355,1065,Net Banking,New York,2023-10-10
+CUST0076,Smartwatch,Accessories,3,493,1479,Credit Card,New York,2023-12-05
+CUST0059,Camera,Electronics,1,1851,1851,Debit Card,New York,2023-07-14
+CUST0072,Monitor,Electronics,3,1808,5424,UPI,Los Angeles,2023-07-09
+CUST0091,Tablet,Electronics,3,646,1938,Credit Card,Phoenix,2023-11-22
+CUST0044,Tablet,Electronics,1,1046,1046,Net Banking,Chicago,2023-11-24
+CUST0177,Tablet,Electronics,3,764,2292,Credit Card,Los Angeles,2023-01-17
+CUST0081,Printer,Office Supplies,2,235,470,Debit Card,Phoenix,2023-06-11
+CUST0055,Monitor,Electronics,2,1911,3822,Net Banking,Los Angeles,2023-05-16
+CUST0036,Tablet,Electronics,3,1249,3747,Cash on Delivery,Chicago,2023-10-27
+CUST0110,Printer,Office Supplies,2,549,1098,Debit Card,Phoenix,2023-09-10
+CUST0024,Laptop,Electronics,1,413,413,Debit Card,Houston,2023-11-02
+CUST0017,Printer,Office Supplies,2,1320,2640,Net Banking,Phoenix,2023-05-09
+CUST0142,Laptop,Electronics,3,1576,4728,Credit Card,Phoenix,2023-05-17
+CUST0197,Smartwatch,Accessories,1,701,701,Net Banking,Los Angeles,2023-08-21
+CUST0001,Camera,Electronics,3,1660,4980,Debit Card,Phoenix,2023-02-24
+CUST0161,Camera,Electronics,3,1139,3417,Cash on Delivery,Los Angeles,2023-03-20
+CUST0096,Headphones,Accessories,3,1694,5082,Cash on Delivery,New York,2023-11-03
+CUST0083,Monitor,Electronics,1,329,329,UPI,Chicago,2023-05-03
+CUST0015,Tablet,Electronics,3,261,783,Credit Card,Houston,2023-02-05
+CUST0195,Headphones,Accessories,1,1451,1451,Net Banking,Phoenix,2023-03-26
+CUST0068,Printer,Office Supplies,1,1204,1204,Debit Card,Chicago,2023-07-24
+CUST0172,Smartwatch,Accessories,2,1942,3884,Cash on Delivery,Houston,2023-03-03
+CUST0064,Tablet,Electronics,1,792,792,Credit Card,Phoenix,2023-10-11
+CUST0059,Tablet,Electronics,1,245,245,Credit Card,Los Angeles,2023-02-04
+CUST0009,Smartwatch,Accessories,1,1152,1152,Debit Card,Chicago,2023-12-09
+CUST0125,Tablet,Electronics,3,370,1110,Cash on Delivery,Phoenix,2023-08-31
+CUST0063,Monitor,Electronics,2,489,978,Credit Card,New York,2023-12-04
+CUST0111,Smartwatch,Accessories,2,941,1882,Net Banking,New York,2023-12-11
+CUST0168,Smartphone,Electronics,1,924,924,UPI,New York,2023-05-08
+CUST0050,Tablet,Electronics,3,1018,3054,Debit Card,Houston,2023-04-04
+CUST0072,Monitor,Electronics,1,1890,1890,Credit Card,Houston,2023-10-09
+CUST0026,Laptop,Electronics,3,1207,3621,Credit Card,New York,2023-05-02
+CUST0043,Printer,Office Supplies,2,1085,2170,Debit Card,Houston,2023-01-31
+CUST0043,Printer,Office Supplies,1,899,899,UPI,Houston,2023-05-27
+CUST0109,Monitor,Electronics,1,488,488,UPI,Los Angeles,2023-01-30
+CUST0149,Laptop,Electronics,3,742,2226,Credit Card,New York,2023-10-27
+CUST0123,Headphones,Accessories,1,1140,1140,Credit Card,Los Angeles,2023-02-05
+CUST0153,Smartphone,Electronics,3,1865,5595,Debit Card,Houston,2023-03-03
+CUST0146,Tablet,Electronics,3,1317,3951,Credit Card,Phoenix,2023-02-11
+CUST0108,Smartwatch,Accessories,2,518,1036,UPI,Los Angeles,2023-05-16
+CUST0102,Headphones,Accessories,3,1421,4263,UPI,Houston,2023-06-11
+CUST0193,Smartphone,Electronics,1,1038,1038,Cash on Delivery,Phoenix,2023-02-21
+CUST0019,Tablet,Electronics,3,643,1929,Debit Card,Chicago,2023-02-05
+CUST0063,Smartwatch,Accessories,2,423,846,Net Banking,Phoenix,2023-12-27
+CUST0078,Laptop,Electronics,3,1773,5319,Cash on Delivery,Chicago,2023-12-06
+CUST0027,Headphones,Accessories,2,336,672,Credit Card,Phoenix,2023-03-21
+CUST0070,Camera,Electronics,3,531,1593,UPI,Los Angeles,2023-12-18
+CUST0163,Camera,Electronics,3,1100,3300,UPI,New York,2023-02-17
+CUST0163,Printer,Office Supplies,2,190,380,Credit Card,Chicago,2023-03-08
+CUST0164,Camera,Electronics,1,1618,1618,Net Banking,Phoenix,2023-12-28
+CUST0110,Laptop,Electronics,1,254,254,Debit Card,Phoenix,2023-01-19
+CUST0095,Headphones,Accessories,2,361,722,Credit Card,Chicago,2023-07-06
+CUST0011,Smartwatch,Accessories,1,1496,1496,Debit Card,New York,2023-07-01
+CUST0200,Printer,Office Supplies,3,1634,4902,Debit Card,Los Angeles,2023-03-25
+CUST0046,Printer,Office Supplies,1,467,467,UPI,Houston,2023-12-09
+CUST0189,Tablet,Electronics,2,426,852,Credit Card,Houston,2023-01-20
+CUST0121,Tablet,Electronics,1,1772,1772,Net Banking,Chicago,2023-06-06
+CUST0059,Tablet,Electronics,1,1451,1451,Debit Card,Houston,2023-06-18
+CUST0072,Smartphone,Electronics,2,819,1638,Cash on Delivery,Houston,2023-12-14
+CUST0138,Smartwatch,Accessories,1,336,336,UPI,Los Angeles,2023-10-25
+CUST0068,Laptop,Electronics,1,1321,1321,Net Banking,Chicago,2023-06-10
+CUST0112,Smartphone,Electronics,2,1942,3884,Cash on Delivery,Los Angeles,2023-05-11
+CUST0012,Printer,Office Supplies,1,1164,1164,Cash on Delivery,Los Angeles,2023-07-06
+CUST0111,Smartphone,Electronics,3,1985,5955,UPI,Phoenix,2023-06-10
+CUST0170,Smartphone,Electronics,3,1943,5829,UPI,Phoenix,2023-06-08
+CUST0171,Printer,Office Supplies,2,924,1848,UPI,Phoenix,2023-03-07
+CUST0050,Printer,Office Supplies,3,876,2628,Debit Card,Phoenix,2023-10-19
+CUST0078,Printer,Office Supplies,3,1807,5421,Credit Card,Chicago,2023-05-27
+CUST0054,Printer,Office Supplies,3,1342,4026,UPI,Houston,2023-08-15
+CUST0114,Tablet,Electronics,3,1069,3207,Debit Card,New York,2023-05-26
+CUST0132,Smartwatch,Accessories,1,1776,1776,Debit Card,Chicago,2023-04-26
+CUST0051,Headphones,Accessories,1,194,194,Debit Card,Houston,2023-11-09
+CUST0197,Smartphone,Electronics,2,948,1896,Cash on Delivery,Los Angeles,2023-12-23
+CUST0099,Monitor,Electronics,2,599,1198,Debit Card,New York,2023-02-24
+CUST0200,Printer,Office Supplies,1,460,460,Cash on Delivery,Houston,2023-01-26
+CUST0143,Tablet,Electronics,1,1034,1034,Debit Card,Houston,2023-12-08
+CUST0136,Smartwatch,Accessories,2,1354,2708,Cash on Delivery,Houston,2023-10-08
+CUST0115,Headphones,Accessories,3,1864,5592,Net Banking,Houston,2023-05-13
+CUST0193,Tablet,Electronics,3,667,2001,Cash on Delivery,Houston,2023-11-17
+CUST0062,Camera,Electronics,2,258,516,UPI,Los Angeles,2023-05-20
+CUST0086,Smartwatch,Accessories,3,265,795,Debit Card,Los Angeles,2023-04-29
+CUST0099,Headphones,Accessories,3,538,1614,Credit Card,Houston,2023-07-28
+CUST0085,Monitor,Electronics,2,227,454,Debit Card,Houston,2023-07-19
+CUST0198,Laptop,Electronics,3,879,2637,Net Banking,New York,2023-06-30
+CUST0077,Printer,Office Supplies,2,1202,2404,Cash on Delivery,Phoenix,2023-04-23
+CUST0125,Tablet,Electronics,2,992,1984,Net Banking,New York,2023-07-19
+CUST0087,Printer,Office Supplies,3,438,1314,Net Banking,Los Angeles,2023-11-15
+CUST0137,Laptop,Electronics,2,1312,2624,Cash on Delivery,New York,2023-02-12
+CUST0165,Printer,Office Supplies,1,1875,1875,Net Banking,Los Angeles,2023-01-26
+CUST0067,Printer,Office Supplies,2,533,1066,Net Banking,Chicago,2023-06-22
+CUST0195,Printer,Office Supplies,2,1640,3280,Net Banking,Chicago,2023-02-11
+CUST0121,Laptop,Electronics,3,1204,3612,Credit Card,Chicago,2023-04-25
+CUST0167,Smartphone,Electronics,3,182,546,Credit Card,Los Angeles,2023-04-13
+CUST0006,Headphones,Accessories,1,358,358,Net Banking,New York,2023-10-16
+CUST0056,Monitor,Electronics,3,624,1872,UPI,Los Angeles,2023-11-07
+CUST0156,Smartphone,Electronics,1,737,737,Credit Card,Phoenix,2023-01-14
+CUST0080,Printer,Office Supplies,2,1564,3128,Debit Card,New York,2023-10-31
+CUST0177,Tablet,Electronics,1,1527,1527,UPI,Phoenix,2023-03-03
+CUST0145,Laptop,Electronics,2,1191,2382,Net Banking,Chicago,2023-02-05
+CUST0130,Smartwatch,Accessories,1,1839,1839,Net Banking,Houston,2023-02-24
+CUST0111,Smartwatch,Accessories,3,1925,5775,Net Banking,Los Angeles,2023-08-11
+CUST0046,Camera,Electronics,3,1755,5265,Cash on Delivery,Houston,2023-08-27
+CUST0112,Camera,Electronics,2,1844,3688,Debit Card,New York,2023-05-23
+CUST0116,Tablet,Electronics,2,1267,2534,Cash on Delivery,Houston,2023-06-22
+CUST0008,Monitor,Electronics,2,472,944,Net Banking,Los Angeles,2023-07-01
+CUST0067,Smartwatch,Accessories,2,1902,3804,Cash on Delivery,Chicago,2023-10-12
+CUST0003,Tablet,Electronics,1,594,594,Net Banking,Houston,2023-10-12
+CUST0195,Tablet,Electronics,3,1075,3225,Net Banking,Houston,2023-01-09
+CUST0024,Camera,Electronics,1,928,928,Debit Card,Chicago,2023-12-06
+CUST0149,Smartwatch,Accessories,2,1233,2466,Cash on Delivery,Chicago,2023-08-06
+CUST0191,Smartwatch,Accessories,2,1539,3078,Net Banking,Chicago,2023-06-06
+CUST0065,Tablet,Electronics,1,1577,1577,Debit Card,Chicago,2023-03-03
+CUST0191,Headphones,Accessories,1,543,543,Net Banking,Chicago,2023-10-29
+CUST0195,Camera,Electronics,1,1805,1805,Debit Card,Chicago,2023-04-27
+CUST0093,Headphones,Accessories,2,128,256,Cash on Delivery,Los Angeles,2023-05-21
+CUST0012,Laptop,Electronics,3,698,2094,Debit Card,Houston,2023-02-22
+CUST0004,Camera,Electronics,2,1080,2160,Net Banking,Chicago,2023-04-05
+CUST0014,Camera,Electronics,2,333,666,Credit Card,Houston,2023-09-09
+CUST0019,Laptop,Electronics,1,405,405,Cash on Delivery,Chicago,2023-02-13
+CUST0064,Smartphone,Electronics,3,1665,4995,Net Banking,Phoenix,2023-11-02
+CUST0159,Tablet,Electronics,3,879,2637,Net Banking,Houston,2023-06-02
+CUST0151,Printer,Office Supplies,2,1264,2528,Cash on Delivery,New York,2023-11-09
+CUST0190,Smartphone,Electronics,1,1381,1381,Debit Card,Chicago,2023-12-05
+CUST0021,Headphones,Accessories,1,455,455,Cash on Delivery,New York,2023-03-22
+CUST0001,Printer,Office Supplies,2,1511,3022,Cash on Delivery,Houston,2023-05-30
+CUST0009,Tablet,Electronics,2,1547,3094,UPI,Houston,2023-02-06
+CUST0176,Tablet,Electronics,2,1713,3426,Cash on Delivery,Los Angeles,2023-08-06
+CUST0030,Tablet,Electronics,3,405,1215,UPI,Los Angeles,2023-02-06
+CUST0016,Headphones,Accessories,2,1318,2636,Cash on Delivery,Chicago,2023-08-13
+CUST0032,Monitor,Electronics,3,722,2166,Net Banking,Chicago,2023-09-14
+CUST0139,Monitor,Electronics,2,264,528,Cash on Delivery,New York,2023-08-10
+CUST0189,Smartwatch,Accessories,3,612,1836,Credit Card,New York,2023-04-28
+CUST0173,Laptop,Electronics,3,1782,5346,UPI,Phoenix,2023-01-21
+CUST0196,Headphones,Accessories,2,1162,2324,Net Banking,Chicago,2023-04-03
+CUST0150,Printer,Office Supplies,3,1767,5301,Net Banking,New York,2023-08-29
+CUST0090,Printer,Office Supplies,2,757,1514,Credit Card,Los Angeles,2023-06-18
+CUST0106,Monitor,Electronics,2,1456,2912,Net Banking,Phoenix,2023-01-19
+CUST0117,Smartphone,Electronics,2,616,1232,UPI,New York,2023-07-26
+CUST0132,Laptop,Electronics,3,1880,5640,Cash on Delivery,Houston,2023-07-31
+CUST0014,Tablet,Electronics,3,840,2520,Cash on Delivery,Houston,2023-11-17
+CUST0114,Laptop,Electronics,1,646,646,Cash on Delivery,Los Angeles,2023-05-28
+CUST0113,Monitor,Electronics,1,159,159,Cash on Delivery,Los Angeles,2023-12-30
+CUST0041,Camera,Electronics,3,128,384,Cash on Delivery,Houston,2023-02-17
+CUST0058,Smartphone,Electronics,2,340,680,Debit Card,Houston,2023-05-30
+CUST0131,Camera,Electronics,2,1809,3618,Net Banking,Houston,2023-05-05
+CUST0117,Headphones,Accessories,2,490,980,Cash on Delivery,Phoenix,2023-03-11
+CUST0018,Camera,Electronics,2,796,1592,Cash on Delivery,Chicago,2023-01-02
+CUST0073,Camera,Electronics,3,1287,3861,Net Banking,Los Angeles,2023-08-17
+CUST0138,Monitor,Electronics,2,780,1560,Cash on Delivery,Phoenix,2023-07-13
+CUST0117,Smartwatch,Accessories,1,1528,1528,Debit Card,Phoenix,2023-07-16
+CUST0060,Printer,Office Supplies,1,751,751,Net Banking,Houston,2023-07-17
+CUST0170,Headphones,Accessories,2,175,350,Debit Card,Phoenix,2023-10-30
+CUST0085,Smartphone,Electronics,2,304,608,Cash on Delivery,Houston,2023-01-08
+CUST0185,Headphones,Accessories,2,1883,3766,Debit Card,New York,2023-08-29
+CUST0068,Smartwatch,Accessories,3,1518,4554,Net Banking,New York,2023-06-18
+CUST0173,Printer,Office Supplies,2,1383,2766,Net Banking,Phoenix,2023-01-19
+CUST0159,Smartphone,Electronics,1,1392,1392,UPI,Los Angeles,2023-02-16
+CUST0112,Smartphone,Electronics,3,1541,4623,Credit Card,Houston,2023-03-27
+CUST0178,Camera,Electronics,1,194,194,UPI,New York,2023-05-31
+CUST0092,Smartwatch,Accessories,2,398,796,Debit Card,Phoenix,2023-07-30
+CUST0145,Headphones,Accessories,1,458,458,Credit Card,Phoenix,2023-07-15
+CUST0159,Tablet,Electronics,2,1969,3938,Cash on Delivery,Los Angeles,2023-04-29
+CUST0119,Camera,Electronics,2,622,1244,Credit Card,Houston,2023-05-28
+CUST0174,Headphones,Accessories,1,1004,1004,UPI,Phoenix,2023-06-03
+CUST0164,Printer,Office Supplies,3,612,1836,Net Banking,Chicago,2023-04-12
+CUST0099,Monitor,Electronics,1,585,585,Net Banking,Phoenix,2023-07-03
+CUST0148,Camera,Electronics,3,704,2112,Credit Card,Houston,2023-05-21
+CUST0003,Laptop,Electronics,3,1626,4878,Net Banking,Chicago,2023-04-28
+CUST0156,Smartwatch,Accessories,1,1403,1403,Debit Card,Phoenix,2023-05-09
+CUST0174,Headphones,Accessories,3,298,894,Credit Card,Chicago,2023-08-14
+CUST0009,Smartwatch,Accessories,3,369,1107,Credit Card,Chicago,2023-06-17
+CUST0192,Printer,Office Supplies,1,511,511,Debit Card,Phoenix,2023-07-07
+CUST0136,Camera,Electronics,1,626,626,Net Banking,Chicago,2023-06-23
+CUST0030,Monitor,Electronics,1,388,388,Debit Card,Houston,2023-10-13
+CUST0094,Smartphone,Electronics,2,128,256,UPI,Phoenix,2023-03-05
+CUST0117,Smartwatch,Accessories,3,1633,4899,UPI,Phoenix,2023-07-15
+CUST0164,Smartwatch,Accessories,1,1482,1482,Debit Card,Houston,2023-01-13
+CUST0159,Smartwatch,Accessories,3,553,1659,Credit Card,Houston,2023-12-25
+CUST0078,Printer,Office Supplies,1,386,386,Credit Card,New York,2023-06-05
+CUST0127,Smartphone,Electronics,1,580,580,Cash on Delivery,Los Angeles,2023-07-18
+CUST0117,Smartwatch,Accessories,3,1621,4863,Cash on Delivery,Houston,2023-10-28
+CUST0191,Headphones,Accessories,2,1441,2882,Credit Card,Houston,2023-11-12
+CUST0105,Camera,Electronics,1,1513,1513,UPI,Los Angeles,2023-08-16
+CUST0114,Tablet,Electronics,2,303,606,UPI,Phoenix,2023-11-27
+CUST0092,Laptop,Electronics,2,665,1330,Debit Card,New York,2023-08-21
+CUST0024,Tablet,Electronics,3,1409,4227,Cash on Delivery,New York,2023-01-26
+CUST0086,Tablet,Electronics,1,1711,1711,Cash on Delivery,Los Angeles,2023-02-05
+CUST0196,Tablet,Electronics,3,542,1626,Debit Card,Chicago,2023-03-17
+CUST0153,Laptop,Electronics,2,1858,3716,Debit Card,Los Angeles,2023-10-04
+CUST0065,Headphones,Accessories,1,1453,1453,Credit Card,Los Angeles,2023-01-08
+CUST0092,Tablet,Electronics,3,763,2289,Credit Card,Los Angeles,2023-05-16
+CUST0014,Headphones,Accessories,3,962,2886,Cash on Delivery,New York,2023-02-02
+CUST0122,Monitor,Electronics,2,1151,2302,Cash on Delivery,New York,2023-08-20
+CUST0129,Tablet,Electronics,3,188,564,Cash on Delivery,Chicago,2023-08-23
+CUST0165,Laptop,Electronics,1,1080,1080,Net Banking,Houston,2023-12-18
+CUST0028,Monitor,Electronics,3,1963,5889,Net Banking,New York,2023-02-11
+CUST0083,Headphones,Accessories,1,358,358,UPI,Phoenix,2023-11-21
+CUST0150,Smartwatch,Accessories,2,1323,2646,Cash on Delivery,Chicago,2023-08-21
+CUST0130,Printer,Office Supplies,1,1724,1724,Credit Card,Phoenix,2023-04-21
+CUST0111,Monitor,Electronics,1,947,947,UPI,Houston,2023-07-24
+CUST0107,Smartphone,Electronics,2,974,1948,UPI,Chicago,2023-07-11
+CUST0040,Monitor,Electronics,1,286,286,Credit Card,New York,2023-08-10
+CUST0025,Smartwatch,Accessories,1,1239,1239,Credit Card,Phoenix,2023-10-15
+CUST0144,Smartwatch,Accessories,3,350,1050,Net Banking,Chicago,2023-12-07
+CUST0193,Printer,Office Supplies,3,205,615,UPI,Phoenix,2023-06-09
+CUST0091,Smartphone,Electronics,3,1139,3417,Debit Card,Los Angeles,2023-12-03
+CUST0124,Tablet,Electronics,1,817,817,Cash on Delivery,Chicago,2023-02-28
+CUST0196,Camera,Electronics,3,563,1689,Net Banking,Phoenix,2023-11-15
+CUST0158,Laptop,Electronics,3,1447,4341,UPI,New York,2023-04-03
+CUST0070,Camera,Electronics,2,818,1636,Credit Card,Los Angeles,2023-03-15
+CUST0145,Printer,Office Supplies,1,390,390,Credit Card,New York,2023-09-29
+CUST0056,Printer,Office Supplies,2,1029,2058,UPI,Los Angeles,2023-07-09
+CUST0080,Smartwatch,Accessories,3,1321,3963,Credit Card,New York,2023-03-21
+CUST0041,Laptop,Electronics,3,267,801,UPI,Houston,2023-12-05
+CUST0109,Monitor,Electronics,3,1005,3015,Net Banking,Chicago,2023-04-21
+CUST0194,Smartphone,Electronics,2,980,1960,Credit Card,Chicago,2023-12-14
+CUST0174,Monitor,Electronics,3,1466,4398,UPI,New York,2023-04-23
+CUST0102,Laptop,Electronics,1,518,518,UPI,Los Angeles,2023-03-12
+CUST0196,Camera,Electronics,2,771,1542,Credit Card,New York,2023-09-12
+CUST0192,Printer,Office Supplies,1,364,364,Net Banking,Phoenix,2023-12-27
+CUST0059,Smartwatch,Accessories,1,913,913,Credit Card,Houston,2023-01-10
+CUST0118,Smartphone,Electronics,2,1279,2558,Net Banking,Phoenix,2023-07-27
+CUST0182,Printer,Office Supplies,2,335,670,Net Banking,New York,2023-06-16
+CUST0044,Monitor,Electronics,3,1983,5949,UPI,New York,2023-08-12
+CUST0028,Tablet,Electronics,2,1306,2612,Net Banking,Phoenix,2023-02-10
+CUST0102,Camera,Electronics,3,795,2385,Debit Card,Chicago,2023-03-28
+CUST0020,Smartphone,Electronics,3,1144,3432,Debit Card,Chicago,2023-06-29
+CUST0187,Headphones,Accessories,1,310,310,Debit Card,Chicago,2023-04-12
+CUST0045,Headphones,Accessories,3,254,762,Debit Card,Houston,2023-08-26
+CUST0194,Monitor,Electronics,3,1992,5976,Cash on Delivery,Phoenix,2023-06-15
+CUST0161,Smartwatch,Accessories,1,1000,1000,Credit Card,Houston,2023-08-15
+CUST0162,Camera,Electronics,2,1311,2622,Credit Card,Chicago,2023-09-17
+CUST0019,Camera,Electronics,2,1025,2050,Credit Card,New York,2023-07-08
+CUST0074,Smartphone,Electronics,3,1869,5607,Credit Card,Phoenix,2023-11-01
+CUST0130,Printer,Office Supplies,2,1288,2576,Cash on Delivery,New York,2023-08-19
+CUST0147,Tablet,Electronics,2,1339,2678,Net Banking,Phoenix,2023-03-19
+CUST0016,Monitor,Electronics,1,1760,1760,UPI,New York,2023-09-16
+CUST0166,Headphones,Accessories,1,607,607,Net Banking,Houston,2023-09-26
+CUST0134,Headphones,Accessories,2,863,1726,UPI,Houston,2023-07-29
+CUST0199,Smartwatch,Accessories,3,1324,3972,Credit Card,Chicago,2023-02-03
+CUST0085,Smartphone,Electronics,3,1489,4467,Net Banking,Chicago,2023-05-10
+CUST0186,Headphones,Accessories,2,266,532,Cash on Delivery,Los Angeles,2023-06-29
+CUST0080,Printer,Office Supplies,1,1318,1318,Credit Card,Chicago,2023-10-14
+CUST0097,Smartwatch,Accessories,1,1472,1472,Cash on Delivery,New York,2023-11-27
+CUST0172,Printer,Office Supplies,3,841,2523,Credit Card,Chicago,2023-06-08
+CUST0047,Tablet,Electronics,2,1669,3338,Net Banking,Los Angeles,2023-04-26
+CUST0036,Headphones,Accessories,1,705,705,Credit Card,Phoenix,2023-10-04
+CUST0190,Laptop,Electronics,3,789,2367,Cash on Delivery,Los Angeles,2023-11-02
+CUST0097,Headphones,Accessories,1,470,470,Cash on Delivery,Los Angeles,2023-08-13
+CUST0012,Printer,Office Supplies,2,1485,2970,Debit Card,Houston,2023-11-09
+CUST0073,Monitor,Electronics,1,1193,1193,Debit Card,Chicago,2023-08-29
+CUST0050,Smartwatch,Accessories,3,1268,3804,Net Banking,Houston,2023-05-25
+CUST0200,Printer,Office Supplies,3,1180,3540,Net Banking,Los Angeles,2023-04-13
+CUST0155,Headphones,Accessories,2,206,412,Net Banking,Chicago,2023-10-11
+CUST0027,Smartphone,Electronics,2,271,542,Debit Card,Chicago,2023-08-19
+CUST0132,Headphones,Accessories,2,287,574,Debit Card,Houston,2023-06-28
+CUST0007,Printer,Office Supplies,1,911,911,Cash on Delivery,Chicago,2023-05-01
+CUST0099,Smartphone,Electronics,2,559,1118,Credit Card,Chicago,2023-02-20
+CUST0183,Smartwatch,Accessories,1,381,381,Credit Card,Chicago,2023-08-30
+CUST0179,Headphones,Accessories,3,1060,3180,Net Banking,Phoenix,2023-01-03
+CUST0021,Laptop,Electronics,2,541,1082,Debit Card,Phoenix,2023-11-08
+CUST0136,Printer,Office Supplies,1,1689,1689,UPI,Los Angeles,2023-06-04
+CUST0032,Laptop,Electronics,1,959,959,Cash on Delivery,Houston,2023-02-02
+CUST0029,Monitor,Electronics,3,1197,3591,Credit Card,Phoenix,2023-10-22
+CUST0062,Headphones,Accessories,2,979,1958,Credit Card,Phoenix,2023-06-30
+CUST0062,Printer,Office Supplies,1,1460,1460,Credit Card,Phoenix,2023-07-04
+CUST0018,Laptop,Electronics,2,1888,3776,Net Banking,New York,2023-11-22
+CUST0100,Smartwatch,Accessories,2,1630,3260,Credit Card,Chicago,2023-02-04
+CUST0089,Tablet,Electronics,3,1445,4335,Credit Card,Phoenix,2023-06-20
+CUST0035,Laptop,Electronics,2,1218,2436,UPI,Los Angeles,2023-12-17
+CUST0119,Monitor,Electronics,3,473,1419,Debit Card,New York,2023-08-23
+CUST0010,Camera,Electronics,1,189,189,Debit Card,New York,2023-06-11
+CUST0080,Printer,Office Supplies,3,1069,3207,UPI,New York,2023-11-28
+CUST0049,Camera,Electronics,2,1865,3730,Credit Card,Chicago,2023-05-20
+CUST0032,Smartwatch,Accessories,2,1921,3842,Net Banking,Houston,2023-07-17
+CUST0087,Headphones,Accessories,2,1517,3034,Net Banking,Chicago,2023-09-23
+CUST0069,Smartphone,Electronics,3,969,2907,Credit Card,Houston,2023-11-05
+CUST0047,Camera,Electronics,2,310,620,Credit Card,Chicago,2023-12-05
+CUST0076,Camera,Electronics,2,1334,2668,Net Banking,Los Angeles,2023-12-20
+CUST0114,Smartwatch,Accessories,2,186,372,UPI,Phoenix,2023-08-11
+CUST0071,Laptop,Electronics,1,1474,1474,Net Banking,Chicago,2023-09-20
+CUST0192,Headphones,Accessories,1,392,392,Cash on Delivery,Houston,2023-01-18
+CUST0033,Smartphone,Electronics,1,1694,1694,UPI,Chicago,2023-07-16
+CUST0146,Laptop,Electronics,3,414,1242,Net Banking,Chicago,2023-07-10
+CUST0114,Smartphone,Electronics,3,381,1143,Cash on Delivery,Chicago,2023-07-23
+CUST0081,Camera,Electronics,1,332,332,Credit Card,Los Angeles,2023-09-13
+CUST0133,Printer,Office Supplies,3,341,1023,UPI,Chicago,2023-12-27
+CUST0115,Tablet,Electronics,3,684,2052,Net Banking,Los Angeles,2023-03-04
+CUST0035,Smartphone,Electronics,2,453,906,Net Banking,New York,2023-12-16
+CUST0082,Smartwatch,Accessories,3,232,696,Cash on Delivery,Phoenix,2023-05-29
+CUST0077,Headphones,Accessories,3,1553,4659,Debit Card,Chicago,2023-09-18
+CUST0058,Smartphone,Electronics,1,1722,1722,Debit Card,Los Angeles,2023-09-10
+CUST0007,Smartwatch,Accessories,3,1272,3816,UPI,Houston,2023-10-10
+CUST0034,Smartphone,Electronics,1,733,733,Net Banking,Houston,2023-09-27
+CUST0106,Printer,Office Supplies,3,251,753,Debit Card,Chicago,2023-11-25
+CUST0019,Monitor,Electronics,2,1492,2984,Cash on Delivery,Chicago,2023-03-07
+CUST0200,Headphones,Accessories,1,986,986,Cash on Delivery,New York,2023-03-05
+CUST0133,Headphones,Accessories,2,437,874,Debit Card,Chicago,2023-12-30
+CUST0058,Smartwatch,Accessories,3,1932,5796,UPI,New York,2023-05-09
+CUST0051,Camera,Electronics,1,1380,1380,UPI,Phoenix,2023-10-01
+CUST0024,Headphones,Accessories,3,1289,3867,Debit Card,Los Angeles,2023-12-04
+CUST0160,Smartwatch,Accessories,3,184,552,Credit Card,New York,2023-01-24
+CUST0165,Camera,Electronics,3,531,1593,Cash on Delivery,Houston,2023-11-13
+CUST0164,Laptop,Electronics,2,1920,3840,Cash on Delivery,Chicago,2023-11-25
+CUST0078,Monitor,Electronics,1,1748,1748,Net Banking,Chicago,2023-08-21
+CUST0019,Laptop,Electronics,1,1000,1000,Net Banking,Houston,2023-08-26
+CUST0053,Smartwatch,Accessories,3,394,1182,UPI,Chicago,2023-06-26
+CUST0103,Headphones,Accessories,2,1154,2308,Cash on Delivery,New York,2023-06-13
+CUST0062,Monitor,Electronics,1,647,647,Net Banking,Los Angeles,2023-03-14
+CUST0025,Laptop,Electronics,2,886,1772,Cash on Delivery,Houston,2023-05-08
+CUST0041,Smartwatch,Accessories,3,1576,4728,UPI,Los Angeles,2023-03-23
+CUST0128,Monitor,Electronics,2,1900,3800,UPI,Houston,2023-01-12
+CUST0024,Printer,Office Supplies,3,1036,3108,Debit Card,Los Angeles,2023-10-26
+CUST0091,Laptop,Electronics,1,676,676,Net Banking,Phoenix,2023-12-01
+CUST0173,Monitor,Electronics,2,1199,2398,Credit Card,New York,2023-08-09
+CUST0035,Camera,Electronics,3,849,2547,Net Banking,Chicago,2023-01-24
+CUST0103,Laptop,Electronics,3,1250,3750,Debit Card,Chicago,2023-10-11
+CUST0074,Smartphone,Electronics,2,1132,2264,Net Banking,Phoenix,2023-05-24
+CUST0160,Smartphone,Electronics,1,298,298,Net Banking,Chicago,2023-06-23
+CUST0143,Smartwatch,Accessories,1,507,507,Cash on Delivery,Phoenix,2023-07-25
+CUST0129,Laptop,Electronics,1,179,179,Debit Card,Chicago,2023-08-31
+CUST0133,Monitor,Electronics,1,1341,1341,Cash on Delivery,Los Angeles,2023-06-17
+CUST0157,Smartwatch,Accessories,1,904,904,Cash on Delivery,Chicago,2023-10-31
+CUST0087,Monitor,Electronics,3,1252,3756,UPI,Houston,2023-01-09
+CUST0095,Smartwatch,Accessories,3,324,972,Net Banking,Phoenix,2023-06-07
+CUST0186,Laptop,Electronics,3,1071,3213,UPI,Phoenix,2023-10-23
+CUST0059,Laptop,Electronics,3,1083,3249,Debit Card,Phoenix,2023-11-19
+CUST0185,Printer,Office Supplies,1,1782,1782,Debit Card,New York,2023-10-21
+CUST0180,Smartphone,Electronics,1,138,138,Net Banking,Chicago,2023-08-03
+CUST0039,Printer,Office Supplies,3,517,1551,Net Banking,Phoenix,2023-11-10
+CUST0121,Laptop,Electronics,3,382,1146,Cash on Delivery,Los Angeles,2023-10-15
+CUST0084,Monitor,Electronics,3,871,2613,UPI,Los Angeles,2023-08-24
+CUST0137,Smartwatch,Accessories,3,825,2475,UPI,Phoenix,2023-09-05
+CUST0050,Tablet,Electronics,2,1242,2484,UPI,Los Angeles,2023-06-02
+CUST0198,Camera,Electronics,3,524,1572,Net Banking,Chicago,2023-09-03
+CUST0090,Camera,Electronics,2,349,698,Cash on Delivery,Phoenix,2023-07-14
+CUST0102,Smartwatch,Accessories,1,694,694,Credit Card,Chicago,2023-02-10
+CUST0089,Monitor,Electronics,3,625,1875,Net Banking,Los Angeles,2023-04-14
+CUST0138,Camera,Electronics,3,1525,4575,UPI,Los Angeles,2023-02-25
+CUST0158,Tablet,Electronics,1,203,203,Cash on Delivery,Los Angeles,2023-11-23
+CUST0060,Laptop,Electronics,1,946,946,UPI,Houston,2023-02-21
+CUST0175,Headphones,Accessories,1,1227,1227,Debit Card,Houston,2023-12-01
+CUST0122,Monitor,Electronics,3,508,1524,UPI,Chicago,2023-05-27
+CUST0166,Laptop,Electronics,1,1435,1435,Cash on Delivery,Los Angeles,2023-10-01
+CUST0190,Laptop,Electronics,1,955,955,Debit Card,New York,2023-07-23
+CUST0127,Headphones,Accessories,3,1886,5658,UPI,New York,2023-01-05
+CUST0077,Smartphone,Electronics,2,682,1364,Net Banking,Phoenix,2023-09-26
+CUST0127,Headphones,Accessories,3,1058,3174,UPI,Los Angeles,2023-02-27
+CUST0085,Headphones,Accessories,3,1039,3117,UPI,Los Angeles,2023-01-08
+CUST0189,Smartwatch,Accessories,2,1262,2524,Debit Card,Los Angeles,2023-11-09
+CUST0164,Printer,Office Supplies,2,1155,2310,UPI,New York,2023-07-25
+CUST0172,Smartphone,Electronics,1,387,387,Net Banking,Chicago,2023-05-08
+CUST0002,Camera,Electronics,2,582,1164,Net Banking,Chicago,2023-06-18
+CUST0078,Laptop,Electronics,2,1438,2876,UPI,Los Angeles,2023-02-01
+CUST0171,Smartphone,Electronics,2,728,1456,Debit Card,Houston,2023-12-18
+CUST0129,Camera,Electronics,3,340,1020,UPI,Chicago,2023-11-11
+CUST0057,Tablet,Electronics,1,1079,1079,Debit Card,Houston,2023-11-07
+CUST0096,Printer,Office Supplies,3,1224,3672,Net Banking,Phoenix,2023-12-07
+CUST0056,Tablet,Electronics,3,1645,4935,Cash on Delivery,New York,2023-09-27
+CUST0115,Smartwatch,Accessories,1,1978,1978,Cash on Delivery,New York,2023-02-01
+CUST0141,Tablet,Electronics,3,1199,3597,Debit Card,Los Angeles,2023-06-17
+CUST0134,Monitor,Electronics,1,1493,1493,Debit Card,Phoenix,2023-09-08
+CUST0024,Monitor,Electronics,1,1028,1028,Debit Card,Phoenix,2023-08-01
+CUST0117,Laptop,Electronics,3,1046,3138,UPI,New York,2023-07-22
+CUST0066,Laptop,Electronics,3,546,1638,Cash on Delivery,New York,2023-01-24
+CUST0109,Smartwatch,Accessories,3,230,690,Cash on Delivery,New York,2023-02-05
+CUST0121,Laptop,Electronics,2,937,1874,Debit Card,Los Angeles,2023-11-25
+CUST0187,Printer,Office Supplies,2,1925,3850,Net Banking,Houston,2023-07-13
+CUST0097,Smartphone,Electronics,3,1455,4365,Cash on Delivery,Los Angeles,2023-12-01
+CUST0090,Smartphone,Electronics,1,1200,1200,Net Banking,Phoenix,2023-03-07
+CUST0187,Tablet,Electronics,1,1648,1648,Credit Card,Chicago,2023-08-26
+CUST0173,Printer,Office Supplies,3,876,2628,Debit Card,Los Angeles,2023-08-24
+CUST0089,Headphones,Accessories,2,486,972,Credit Card,New York,2023-12-05
+CUST0108,Laptop,Electronics,1,522,522,Credit Card,New York,2023-11-01
+CUST0009,Monitor,Electronics,3,1476,4428,Credit Card,Los Angeles,2023-01-23
+CUST0103,Monitor,Electronics,1,1205,1205,Debit Card,New York,2023-03-13
+CUST0129,Camera,Electronics,1,1770,1770,Cash on Delivery,Chicago,2023-10-23
+CUST0154,Smartwatch,Accessories,1,718,718,Debit Card,Phoenix,2023-04-24
+CUST0106,Camera,Electronics,2,224,448,Cash on Delivery,Phoenix,2023-03-31
+CUST0161,Printer,Office Supplies,3,1115,3345,Credit Card,Chicago,2023-11-26
+CUST0172,Printer,Office Supplies,3,752,2256,Net Banking,Houston,2023-03-18
+CUST0077,Printer,Office Supplies,1,1645,1645,Cash on Delivery,Houston,2023-05-04
+CUST0058,Camera,Electronics,3,395,1185,Net Banking,New York,2023-10-15
+CUST0106,Printer,Office Supplies,3,1185,3555,Debit Card,Houston,2023-05-05
+CUST0066,Tablet,Electronics,2,1424,2848,Credit Card,Houston,2023-07-09
+CUST0024,Tablet,Electronics,1,649,649,Net Banking,Phoenix,2023-11-05
+CUST0011,Smartphone,Electronics,1,1747,1747,Cash on Delivery,Phoenix,2023-04-22
+CUST0123,Tablet,Electronics,2,720,1440,Credit Card,Los Angeles,2023-04-08
+CUST0190,Smartphone,Electronics,3,1644,4932,Net Banking,Los Angeles,2023-12-23
+CUST0155,Tablet,Electronics,2,1974,3948,Debit Card,Phoenix,2023-06-14
+CUST0199,Camera,Electronics,2,1054,2108,Cash on Delivery,Chicago,2023-06-07
+CUST0067,Smartwatch,Accessories,3,1907,5721,Net Banking,Houston,2023-02-20
+CUST0185,Monitor,Electronics,2,1972,3944,Debit Card,Chicago,2023-06-10
+CUST0106,Laptop,Electronics,3,1869,5607,Debit Card,Los Angeles,2023-01-09
+CUST0067,Printer,Office Supplies,2,412,824,Debit Card,Chicago,2023-04-28
+CUST0098,Tablet,Electronics,2,1227,2454,UPI,Chicago,2023-09-08
+CUST0186,Monitor,Electronics,2,444,888,UPI,Los Angeles,2023-03-13
+CUST0185,Monitor,Electronics,1,1977,1977,Cash on Delivery,New York,2023-09-26
+CUST0009,Smartphone,Electronics,3,199,597,Credit Card,Houston,2023-03-12
+CUST0162,Tablet,Electronics,1,1548,1548,Debit Card,New York,2023-04-22
+CUST0130,Monitor,Electronics,2,223,446,Cash on Delivery,Phoenix,2023-09-05
+CUST0169,Monitor,Electronics,1,113,113,Cash on Delivery,Phoenix,2023-07-30
+CUST0004,Laptop,Electronics,3,1579,4737,UPI,Phoenix,2023-05-27
+CUST0005,Printer,Office Supplies,1,319,319,Credit Card,Phoenix,2023-03-18
+CUST0062,Tablet,Electronics,3,1178,3534,UPI,Chicago,2023-05-17
+CUST0102,Smartphone,Electronics,2,931,1862,Net Banking,Phoenix,2023-05-05
+CUST0179,Tablet,Electronics,2,1500,3000,Credit Card,New York,2023-02-17
+CUST0104,Printer,Office Supplies,2,1231,2462,Net Banking,New York,2023-11-23
+CUST0003,Headphones,Accessories,1,1123,1123,Net Banking,Chicago,2023-10-17
+CUST0025,Laptop,Electronics,1,532,532,Cash on Delivery,Houston,2023-05-19
+CUST0012,Smartphone,Electronics,3,1995,5985,UPI,Phoenix,2023-10-16
+CUST0169,Laptop,Electronics,1,1841,1841,UPI,New York,2023-04-17
+CUST0151,Headphones,Accessories,3,1781,5343,Net Banking,New York,2023-06-03
+CUST0042,Tablet,Electronics,3,1809,5427,Net Banking,Phoenix,2023-06-19
+CUST0099,Headphones,Accessories,3,1583,4749,Credit Card,Phoenix,2023-06-27
+CUST0014,Smartphone,Electronics,2,575,1150,Credit Card,Chicago,2023-11-06
+CUST0197,Printer,Office Supplies,2,160,320,UPI,Houston,2023-09-09
+CUST0059,Smartwatch,Accessories,3,868,2604,Net Banking,Los Angeles,2023-12-15
+CUST0150,Printer,Office Supplies,1,1681,1681,Cash on Delivery,Chicago,2023-05-07
+CUST0183,Smartphone,Electronics,1,648,648,Debit Card,Houston,2023-12-31
+CUST0163,Headphones,Accessories,3,897,2691,UPI,Chicago,2023-02-24
+CUST0024,Laptop,Electronics,2,1010,2020,UPI,Chicago,2023-02-22
+CUST0034,Smartphone,Electronics,1,982,982,Net Banking,Phoenix,2023-10-12
+CUST0132,Printer,Office Supplies,1,153,153,Credit Card,Chicago,2023-10-11
+CUST0024,Smartwatch,Accessories,2,125,250,UPI,Houston,2023-07-18
+CUST0200,Smartphone,Electronics,3,1945,5835,Cash on Delivery,Los Angeles,2023-10-20
+CUST0134,Headphones,Accessories,3,879,2637,Debit Card,Los Angeles,2023-05-18
+CUST0078,Camera,Electronics,2,398,796,Credit Card,Los Angeles,2023-08-11
+CUST0071,Printer,Office Supplies,2,1091,2182,Credit Card,Chicago,2023-05-09
+CUST0064,Monitor,Electronics,3,1362,4086,Debit Card,Houston,2023-02-24
+CUST0035,Camera,Electronics,1,910,910,UPI,Phoenix,2023-07-14
+CUST0085,Monitor,Electronics,2,981,1962,Cash on Delivery,Los Angeles,2023-06-03
+CUST0083,Tablet,Electronics,2,743,1486,Debit Card,Houston,2023-06-13
+CUST0075,Monitor,Electronics,3,1701,5103,Debit Card,Chicago,2023-07-12
+CUST0072,Printer,Office Supplies,2,333,666,Cash on Delivery,Los Angeles,2023-10-31
+CUST0140,Headphones,Accessories,3,1672,5016,Cash on Delivery,New York,2023-08-25
+CUST0182,Tablet,Electronics,2,1733,3466,UPI,New York,2023-07-29
+CUST0173,Monitor,Electronics,1,1397,1397,UPI,Los Angeles,2023-05-10
+CUST0169,Headphones,Accessories,3,966,2898,Net Banking,New York,2023-08-18
+CUST0154,Monitor,Electronics,3,920,2760,Cash on Delivery,Phoenix,2023-12-21
+CUST0108,Laptop,Electronics,2,1536,3072,Cash on Delivery,Phoenix,2023-11-23
+CUST0022,Smartphone,Electronics,1,1446,1446,UPI,Los Angeles,2023-11-28
+CUST0157,Laptop,Electronics,3,1421,4263,Net Banking,Chicago,2023-08-09
+CUST0028,Laptop,Electronics,1,629,629,Debit Card,Phoenix,2023-09-23
+CUST0143,Tablet,Electronics,2,866,1732,Net Banking,Houston,2023-12-14
+CUST0151,Headphones,Accessories,2,150,300,Net Banking,New York,2023-06-01
+CUST0107,Smartphone,Electronics,1,1802,1802,Debit Card,Chicago,2023-06-09
+CUST0088,Monitor,Electronics,1,1167,1167,Net Banking,Chicago,2023-09-01
+CUST0025,Monitor,Electronics,3,1526,4578,Net Banking,Chicago,2023-02-04
+CUST0077,Laptop,Electronics,3,335,1005,Credit Card,Chicago,2023-11-28
+CUST0028,Headphones,Accessories,3,599,1797,Cash on Delivery,Los Angeles,2023-10-10
+CUST0041,Smartwatch,Accessories,3,973,2919,Net Banking,Los Angeles,2023-07-27
+CUST0162,Headphones,Accessories,1,1411,1411,Net Banking,Houston,2023-01-15
+CUST0189,Tablet,Electronics,2,1312,2624,Net Banking,Houston,2023-01-03
+CUST0181,Tablet,Electronics,1,670,670,Credit Card,Phoenix,2023-02-22
+CUST0138,Headphones,Accessories,2,767,1534,Debit Card,Houston,2023-02-28
+CUST0068,Monitor,Electronics,3,1408,4224,UPI,Phoenix,2023-07-18
+CUST0157,Printer,Office Supplies,3,333,999,UPI,Chicago,2023-08-23
+CUST0159,Headphones,Accessories,3,1545,4635,UPI,Phoenix,2023-10-30
+CUST0022,Headphones,Accessories,2,341,682,Debit Card,Chicago,2023-03-01
+CUST0047,Smartwatch,Accessories,3,389,1167,Cash on Delivery,Houston,2023-08-03
+CUST0153,Headphones,Accessories,3,885,2655,Net Banking,Los Angeles,2023-09-07
+CUST0163,Headphones,Accessories,3,441,1323,Net Banking,Chicago,2023-03-13
+CUST0048,Smartwatch,Accessories,2,1368,2736,Credit Card,Chicago,2023-01-05
+CUST0125,Headphones,Accessories,1,1769,1769,Net Banking,Phoenix,2023-09-16
+CUST0168,Monitor,Electronics,2,1502,3004,Net Banking,Houston,2023-12-30
+CUST0114,Monitor,Electronics,1,269,269,Cash on Delivery,New York,2023-04-23
+CUST0075,Laptop,Electronics,2,560,1120,Cash on Delivery,Chicago,2023-03-28
+CUST0200,Monitor,Electronics,3,1620,4860,Net Banking,Phoenix,2023-09-19
+CUST0029,Smartphone,Electronics,2,1687,3374,Cash on Delivery,Chicago,2023-10-05
+CUST0194,Laptop,Electronics,3,1003,3009,Cash on Delivery,Los Angeles,2023-08-06
+CUST0027,Tablet,Electronics,2,1891,3782,Credit Card,Houston,2023-05-15
+CUST0090,Smartphone,Electronics,2,1872,3744,Credit Card,Los Angeles,2023-04-18
+CUST0189,Smartwatch,Accessories,3,1349,4047,Net Banking,Los Angeles,2023-11-12
+CUST0036,Tablet,Electronics,1,1749,1749,Credit Card,Phoenix,2023-06-29
+CUST0137,Camera,Electronics,3,1203,3609,Debit Card,Chicago,2023-12-27
+CUST0075,Camera,Electronics,3,647,1941,Cash on Delivery,New York,2023-03-11
+CUST0193,Printer,Office Supplies,1,667,667,Debit Card,Los Angeles,2023-05-08
+CUST0038,Smartwatch,Accessories,1,1659,1659,Net Banking,Houston,2023-03-14
+CUST0148,Camera,Electronics,3,948,2844,Net Banking,Houston,2023-02-08
+CUST0163,Smartphone,Electronics,2,1155,2310,UPI,Chicago,2023-08-21
+CUST0125,Smartwatch,Accessories,3,105,315,Credit Card,Houston,2023-11-22
+CUST0171,Smartwatch,Accessories,1,1729,1729,Cash on Delivery,Houston,2023-04-22
+CUST0110,Tablet,Electronics,2,649,1298,UPI,Chicago,2023-06-22
+CUST0141,Headphones,Accessories,3,1845,5535,Net Banking,Chicago,2023-12-16
+CUST0196,Laptop,Electronics,1,303,303,Net Banking,New York,2023-03-05
+CUST0041,Monitor,Electronics,2,101,202,Net Banking,Los Angeles,2023-12-19
+CUST0034,Camera,Electronics,1,1890,1890,UPI,New York,2023-12-02
+CUST0093,Camera,Electronics,1,861,861,Debit Card,New York,2023-07-22
+CUST0161,Camera,Electronics,3,1532,4596,Debit Card,Houston,2023-12-02
+CUST0024,Smartphone,Electronics,1,537,537,Net Banking,New York,2023-03-09
+CUST0152,Tablet,Electronics,3,1492,4476,Net Banking,New York,2023-01-05
+CUST0179,Smartwatch,Accessories,1,1861,1861,Net Banking,Los Angeles,2023-09-02
+CUST0019,Tablet,Electronics,2,282,564,Credit Card,New York,2023-06-10
+CUST0095,Camera,Electronics,1,883,883,Debit Card,Los Angeles,2023-02-05
+CUST0136,Laptop,Electronics,3,1431,4293,Debit Card,Houston,2023-06-29
+CUST0185,Tablet,Electronics,3,1632,4896,Debit Card,Houston,2023-11-12
+CUST0176,Monitor,Electronics,1,277,277,Credit Card,Los Angeles,2023-03-05
+CUST0151,Printer,Office Supplies,2,979,1958,UPI,Los Angeles,2023-05-07
+CUST0071,Smartphone,Electronics,1,1233,1233,Cash on Delivery,Phoenix,2023-11-08
+CUST0073,Laptop,Electronics,3,1893,5679,UPI,Los Angeles,2023-09-23
+CUST0156,Tablet,Electronics,3,902,2706,UPI,New York,2023-05-03
+CUST0127,Printer,Office Supplies,1,593,593,Net Banking,Phoenix,2023-02-06
+CUST0136,Laptop,Electronics,2,748,1496,Debit Card,Houston,2023-10-19
+CUST0108,Smartwatch,Accessories,3,1498,4494,Debit Card,Houston,2023-02-07
+CUST0005,Smartphone,Electronics,1,636,636,Debit Card,New York,2023-01-31
+CUST0102,Camera,Electronics,3,1559,4677,Cash on Delivery,Houston,2023-08-05
+CUST0180,Printer,Office Supplies,1,1411,1411,Cash on Delivery,Phoenix,2023-11-12
+CUST0040,Camera,Electronics,1,734,734,Credit Card,Phoenix,2023-04-15
+CUST0040,Smartwatch,Accessories,2,1301,2602,Credit Card,Chicago,2023-12-24
+CUST0112,Tablet,Electronics,1,600,600,Credit Card,Houston,2023-03-01
+CUST0117,Laptop,Electronics,2,1464,2928,Debit Card,New York,2023-01-07
+CUST0182,Headphones,Accessories,3,123,369,Debit Card,Houston,2023-06-27
+CUST0134,Camera,Electronics,1,861,861,Debit Card,Chicago,2023-03-02
+CUST0198,Laptop,Electronics,2,1752,3504,Net Banking,Chicago,2023-09-26
+CUST0017,Camera,Electronics,3,1280,3840,Credit Card,Houston,2023-08-22
+CUST0131,Smartwatch,Accessories,1,1123,1123,Cash on Delivery,Los Angeles,2023-07-08
+CUST0041,Camera,Electronics,1,1931,1931,Cash on Delivery,New York,2023-04-27
+CUST0190,Laptop,Electronics,1,1858,1858,Credit Card,Los Angeles,2023-01-24
+CUST0121,Smartwatch,Accessories,2,1984,3968,Debit Card,Los Angeles,2023-01-19
+CUST0142,Printer,Office Supplies,1,759,759,Debit Card,Houston,2023-06-13
+CUST0070,Smartphone,Electronics,3,863,2589,Credit Card,Phoenix,2023-12-11
+CUST0014,Headphones,Accessories,1,1747,1747,Cash on Delivery,New York,2023-07-25
+CUST0018,Monitor,Electronics,2,1684,3368,UPI,Chicago,2023-02-14
+CUST0142,Monitor,Electronics,1,855,855,Debit Card,Chicago,2023-10-16
+CUST0078,Tablet,Electronics,2,854,1708,Cash on Delivery,Houston,2023-04-11
+CUST0188,Tablet,Electronics,1,113,113,Net Banking,New York,2023-04-30
+CUST0139,Smartwatch,Accessories,3,1819,5457,Credit Card,Chicago,2023-01-01
+CUST0195,Printer,Office Supplies,3,1589,4767,UPI,New York,2023-04-16
+CUST0136,Tablet,Electronics,2,1107,2214,Credit Card,Los Angeles,2023-12-31
+CUST0072,Smartphone,Electronics,1,1986,1986,Debit Card,Phoenix,2023-07-31
+CUST0180,Smartwatch,Accessories,2,1631,3262,Credit Card,Phoenix,2023-02-18
+CUST0130,Headphones,Accessories,3,1779,5337,Net Banking,New York,2023-10-31
+CUST0146,Laptop,Electronics,2,1456,2912,Debit Card,Los Angeles,2023-05-30
+CUST0067,Smartwatch,Accessories,2,1535,3070,UPI,Chicago,2023-08-20
+CUST0070,Tablet,Electronics,1,515,515,Debit Card,Phoenix,2023-02-25
+CUST0040,Smartphone,Electronics,1,1020,1020,Net Banking,Chicago,2023-07-28
+CUST0031,Smartwatch,Accessories,1,1025,1025,UPI,Houston,2023-05-16
+CUST0031,Smartphone,Electronics,1,1753,1753,UPI,Phoenix,2023-01-21
+CUST0056,Smartwatch,Accessories,1,286,286,Debit Card,Chicago,2023-07-22
+CUST0132,Laptop,Electronics,3,712,2136,UPI,Los Angeles,2023-01-16
+CUST0104,Monitor,Electronics,3,1632,4896,Cash on Delivery,Los Angeles,2023-02-18
+CUST0119,Smartphone,Electronics,1,348,348,Credit Card,New York,2023-04-24
+CUST0034,Tablet,Electronics,2,862,1724,Credit Card,Phoenix,2023-10-28
+CUST0067,Smartphone,Electronics,1,232,232,Debit Card,Houston,2023-03-07
+CUST0024,Smartwatch,Accessories,1,187,187,Net Banking,New York,2023-03-28
+CUST0147,Printer,Office Supplies,3,908,2724,Net Banking,New York,2023-07-15
+CUST0175,Printer,Office Supplies,1,824,824,Debit Card,Los Angeles,2023-05-21
+CUST0072,Monitor,Electronics,1,170,170,Cash on Delivery,Phoenix,2023-11-12
+CUST0063,Camera,Electronics,2,943,1886,Cash on Delivery,Houston,2023-02-01
+CUST0023,Camera,Electronics,2,381,762,Net Banking,Los Angeles,2023-11-26
+CUST0135,Tablet,Electronics,3,1742,5226,Cash on Delivery,New York,2023-07-15
+CUST0183,Smartwatch,Accessories,2,1215,2430,Net Banking,Chicago,2023-10-17
+CUST0129,Smartwatch,Accessories,2,653,1306,Debit Card,New York,2023-06-13
+CUST0153,Tablet,Electronics,1,1934,1934,UPI,New York,2023-08-30
+CUST0136,Smartwatch,Accessories,3,576,1728,Debit Card,New York,2023-05-07
+CUST0169,Tablet,Electronics,2,1192,2384,Credit Card,Los Angeles,2023-10-22
+CUST0100,Smartwatch,Accessories,1,460,460,Debit Card,Phoenix,2023-06-12
+CUST0189,Smartwatch,Accessories,3,157,471,UPI,Phoenix,2023-10-16
+CUST0037,Tablet,Electronics,2,1210,2420,UPI,Los Angeles,2023-09-09
+CUST0010,Smartphone,Electronics,1,576,576,Cash on Delivery,Los Angeles,2023-01-11
+CUST0135,Monitor,Electronics,1,779,779,Cash on Delivery,Los Angeles,2023-03-08
+CUST0088,Headphones,Accessories,2,221,442,Credit Card,Los Angeles,2023-10-28
+CUST0181,Headphones,Accessories,1,1833,1833,Cash on Delivery,Chicago,2023-02-07
+CUST0096,Printer,Office Supplies,3,306,918,UPI,Chicago,2023-06-15
+CUST0035,Headphones,Accessories,3,994,2982,Net Banking,Chicago,2023-03-31
+CUST0182,Smartwatch,Accessories,1,1463,1463,Cash on Delivery,Los Angeles,2023-07-13
+CUST0079,Camera,Electronics,1,463,463,Credit Card,Phoenix,2023-07-20
+CUST0198,Laptop,Electronics,1,1333,1333,UPI,Phoenix,2023-04-24
+CUST0164,Smartphone,Electronics,2,388,776,UPI,New York,2023-05-02
+CUST0089,Smartwatch,Accessories,1,1402,1402,Credit Card,Chicago,2023-08-17
+CUST0003,Camera,Electronics,1,611,611,Credit Card,Chicago,2023-05-12
+CUST0028,Laptop,Electronics,1,890,890,Net Banking,Houston,2023-03-27
+CUST0106,Monitor,Electronics,2,819,1638,Cash on Delivery,Houston,2023-02-21
+CUST0123,Tablet,Electronics,1,1024,1024,Credit Card,New York,2023-05-31
+CUST0006,Smartwatch,Accessories,2,314,628,Credit Card,Chicago,2023-03-29
+CUST0097,Headphones,Accessories,3,253,759,Cash on Delivery,New York,2023-06-23
+CUST0153,Monitor,Electronics,3,163,489,Net Banking,Los Angeles,2023-11-07
+CUST0112,Headphones,Accessories,1,307,307,UPI,Los Angeles,2023-04-08
+CUST0105,Camera,Electronics,3,676,2028,UPI,Los Angeles,2023-02-19
+CUST0013,Printer,Office Supplies,3,1225,3675,Net Banking,Los Angeles,2023-01-28
+CUST0093,Laptop,Electronics,2,279,558,UPI,Phoenix,2023-09-03
+CUST0052,Smartphone,Electronics,1,523,523,Debit Card,Chicago,2023-02-11
+CUST0122,Smartphone,Electronics,2,1707,3414,Net Banking,Houston,2023-09-08
+CUST0170,Camera,Electronics,1,1414,1414,Cash on Delivery,Houston,2023-04-05
+CUST0095,Printer,Office Supplies,2,482,964,Net Banking,New York,2023-05-15
+CUST0113,Monitor,Electronics,2,563,1126,UPI,Phoenix,2023-02-01
+CUST0039,Smartphone,Electronics,1,1468,1468,UPI,Phoenix,2023-07-31
+CUST0194,Tablet,Electronics,3,224,672,Net Banking,Phoenix,2023-08-03
+CUST0138,Monitor,Electronics,3,1905,5715,Debit Card,Houston,2023-06-03
+CUST0021,Printer,Office Supplies,3,171,513,Cash on Delivery,Phoenix,2023-09-22
+CUST0147,Headphones,Accessories,1,1650,1650,Net Banking,Los Angeles,2023-03-27
+CUST0055,Tablet,Electronics,1,187,187,Net Banking,New York,2023-12-16
+CUST0112,Tablet,Electronics,3,402,1206,Cash on Delivery,Chicago,2023-06-13
+CUST0187,Smartphone,Electronics,1,894,894,Cash on Delivery,Houston,2023-10-10
+CUST0084,Camera,Electronics,3,1038,3114,Credit Card,Phoenix,2023-10-28
+CUST0134,Printer,Office Supplies,1,948,948,Debit Card,Los Angeles,2023-10-18
+CUST0151,Smartphone,Electronics,1,1252,1252,Credit Card,Chicago,2023-10-02
+CUST0089,Printer,Office Supplies,2,884,1768,Net Banking,Phoenix,2023-11-08
+CUST0122,Laptop,Electronics,1,664,664,Net Banking,Los Angeles,2023-11-13
+CUST0156,Printer,Office Supplies,1,910,910,UPI,Los Angeles,2023-01-26
+CUST0191,Monitor,Electronics,2,1937,3874,UPI,New York,2023-06-22
+CUST0078,Camera,Electronics,2,1826,3652,Net Banking,New York,2023-04-27
+CUST0035,Camera,Electronics,3,1007,3021,UPI,Chicago,2023-08-02
+CUST0155,Smartphone,Electronics,1,1004,1004,Debit Card,Houston,2023-09-06
+CUST0195,Smartwatch,Accessories,1,1155,1155,Debit Card,New York,2023-06-09
+CUST0182,Printer,Office Supplies,1,1698,1698,Cash on Delivery,Phoenix,2023-01-15
+CUST0045,Tablet,Electronics,1,1814,1814,Credit Card,Los Angeles,2023-01-17
+CUST0117,Laptop,Electronics,2,1543,3086,Debit Card,Chicago,2023-07-08
+CUST0119,Printer,Office Supplies,3,1990,5970,Credit Card,New York,2023-05-04
+CUST0096,Monitor,Electronics,3,1013,3039,Debit Card,Houston,2023-10-28
+CUST0142,Smartwatch,Accessories,2,434,868,UPI,New York,2023-05-26
+CUST0008,Printer,Office Supplies,1,433,433,Cash on Delivery,Los Angeles,2023-04-24
+CUST0166,Tablet,Electronics,3,523,1569,UPI,Houston,2023-09-20
+CUST0006,Laptop,Electronics,2,1966,3932,Debit Card,Los Angeles,2023-11-04
+CUST0003,Tablet,Electronics,2,1345,2690,UPI,Chicago,2023-08-05
+CUST0097,Smartwatch,Accessories,2,616,1232,Debit Card,Houston,2023-06-04
+CUST0174,Printer,Office Supplies,3,309,927,Credit Card,Phoenix,2023-12-06
+CUST0096,Camera,Electronics,2,1501,3002,Credit Card,Houston,2023-02-02
+CUST0087,Camera,Electronics,3,765,2295,UPI,Chicago,2023-12-02
+CUST0183,Camera,Electronics,1,407,407,Cash on Delivery,Los Angeles,2023-01-30
+CUST0154,Printer,Office Supplies,3,754,2262,Debit Card,New York,2023-12-02
+CUST0128,Camera,Electronics,2,1957,3914,Net Banking,Houston,2023-07-18
+CUST0189,Laptop,Electronics,3,1550,4650,Cash on Delivery,Los Angeles,2023-06-25
+CUST0186,Tablet,Electronics,3,1194,3582,Net Banking,Chicago,2023-09-17
+CUST0077,Headphones,Accessories,3,1895,5685,Cash on Delivery,Los Angeles,2023-05-31
+CUST0025,Monitor,Electronics,1,1617,1617,UPI,Phoenix,2023-04-04
+CUST0175,Smartwatch,Accessories,3,282,846,Debit Card,Chicago,2023-04-25
+CUST0191,Camera,Electronics,2,1714,3428,UPI,Chicago,2023-05-14
+CUST0150,Camera,Electronics,2,1843,3686,Credit Card,Houston,2023-01-28
+CUST0163,Smartphone,Electronics,2,1921,3842,Debit Card,Phoenix,2023-03-03
+CUST0175,Printer,Office Supplies,3,711,2133,Net Banking,New York,2023-03-19
+CUST0036,Tablet,Electronics,2,938,1876,Cash on Delivery,Houston,2023-03-15
+CUST0081,Headphones,Accessories,1,1098,1098,UPI,Los Angeles,2023-06-10
+CUST0163,Laptop,Electronics,1,1025,1025,UPI,Los Angeles,2023-03-28
+CUST0148,Headphones,Accessories,2,1708,3416,Credit Card,Los Angeles,2023-11-11
+CUST0112,Printer,Office Supplies,2,978,1956,Net Banking,Houston,2023-01-03
+CUST0010,Tablet,Electronics,3,864,2592,Credit Card,Chicago,2023-09-29
+CUST0049,Laptop,Electronics,3,108,324,Debit Card,Los Angeles,2023-12-22
+CUST0089,Camera,Electronics,1,310,310,Net Banking,Phoenix,2023-10-29
+CUST0079,Headphones,Accessories,1,1787,1787,Credit Card,Chicago,2023-05-29
+CUST0117,Smartwatch,Accessories,2,1918,3836,Debit Card,Chicago,2023-09-08
+CUST0092,Tablet,Electronics,1,1957,1957,Net Banking,New York,2023-04-27
+CUST0058,Headphones,Accessories,1,1603,1603,Credit Card,Phoenix,2023-09-16
+CUST0044,Smartphone,Electronics,2,1556,3112,Credit Card,Houston,2023-11-24
+CUST0066,Laptop,Electronics,3,198,594,Credit Card,New York,2023-01-25
+CUST0177,Smartphone,Electronics,2,1009,2018,Net Banking,New York,2023-10-08
+CUST0065,Monitor,Electronics,3,413,1239,Debit Card,New York,2023-06-04
+CUST0108,Smartphone,Electronics,3,1165,3495,UPI,Phoenix,2023-11-07
+CUST0180,Headphones,Accessories,2,1801,3602,Credit Card,Phoenix,2023-11-13
+CUST0031,Camera,Electronics,1,1707,1707,Credit Card,Houston,2023-04-12
+CUST0156,Tablet,Electronics,2,1802,3604,Cash on Delivery,Los Angeles,2023-07-03
+CUST0181,Printer,Office Supplies,2,428,856,Credit Card,Phoenix,2023-09-12
+CUST0054,Monitor,Electronics,2,580,1160,Credit Card,New York,2023-12-10
+CUST0023,Smartphone,Electronics,3,1470,4410,Net Banking,Los Angeles,2023-02-16
+CUST0200,Smartphone,Electronics,3,1581,4743,Credit Card,Chicago,2023-11-26
+CUST0060,Monitor,Electronics,2,640,1280,Net Banking,New York,2023-02-21
+CUST0045,Laptop,Electronics,2,837,1674,UPI,Houston,2023-03-01
+CUST0025,Laptop,Electronics,1,1844,1844,Debit Card,Los Angeles,2023-06-18
+CUST0092,Monitor,Electronics,3,649,1947,Credit Card,Chicago,2023-06-25
+CUST0047,Smartphone,Electronics,2,919,1838,Net Banking,Chicago,2023-07-17
+CUST0177,Monitor,Electronics,2,1428,2856,Debit Card,New York,2023-03-09
+CUST0179,Laptop,Electronics,1,312,312,Net Banking,Phoenix,2023-09-05
+CUST0146,Monitor,Electronics,1,1351,1351,Net Banking,Chicago,2023-11-10
+CUST0008,Headphones,Accessories,2,1984,3968,Net Banking,New York,2023-07-30
+CUST0113,Laptop,Electronics,1,635,635,UPI,New York,2023-12-27
+CUST0174,Tablet,Electronics,3,1888,5664,UPI,Phoenix,2023-09-25
+CUST0177,Smartphone,Electronics,2,1455,2910,Debit Card,Houston,2023-06-27
+CUST0170,Printer,Office Supplies,1,1818,1818,Cash on Delivery,Phoenix,2023-01-28
+CUST0003,Headphones,Accessories,3,1838,5514,Net Banking,Houston,2023-03-26
+CUST0020,Monitor,Electronics,2,593,1186,UPI,Chicago,2023-01-26
+CUST0130,Tablet,Electronics,3,1417,4251,Net Banking,Houston,2023-05-01
+CUST0021,Monitor,Electronics,2,1740,3480,Cash on Delivery,Houston,2023-02-15
+CUST0128,Monitor,Electronics,2,343,686,Net Banking,New York,2023-02-22
+CUST0104,Printer,Office Supplies,1,1241,1241,Cash on Delivery,New York,2023-02-16
+CUST0155,Camera,Electronics,3,1251,3753,Debit Card,Houston,2023-06-24
+CUST0094,Laptop,Electronics,1,1829,1829,Net Banking,Chicago,2023-10-14
+CUST0197,Monitor,Electronics,3,1445,4335,UPI,Houston,2023-02-28
+CUST0025,Tablet,Electronics,1,799,799,UPI,Chicago,2023-10-08
+CUST0134,Smartwatch,Accessories,3,317,951,Credit Card,Los Angeles,2023-09-10
+CUST0036,Printer,Office Supplies,1,620,620,Cash on Delivery,Los Angeles,2023-04-07
+CUST0031,Printer,Office Supplies,1,1036,1036,Debit Card,Chicago,2023-02-25
+CUST0194,Printer,Office Supplies,1,1997,1997,Cash on Delivery,New York,2023-08-19
+CUST0118,Headphones,Accessories,2,108,216,Cash on Delivery,New York,2023-10-11
+CUST0111,Monitor,Electronics,3,1699,5097,Debit Card,Phoenix,2023-03-30
+CUST0188,Headphones,Accessories,1,893,893,Cash on Delivery,Phoenix,2023-06-14
+CUST0130,Printer,Office Supplies,2,1347,2694,Debit Card,Chicago,2023-07-23
+CUST0088,Camera,Electronics,2,1748,3496,Debit Card,Los Angeles,2023-07-31
+CUST0155,Camera,Electronics,3,1221,3663,UPI,Phoenix,2023-11-20
+CUST0056,Tablet,Electronics,1,1378,1378,UPI,Chicago,2023-12-11
+CUST0034,Headphones,Accessories,3,1211,3633,UPI,New York,2023-06-30
+CUST0144,Monitor,Electronics,3,1268,3804,Net Banking,Phoenix,2023-05-27
+CUST0109,Laptop,Electronics,3,318,954,Credit Card,Houston,2023-03-16
+CUST0014,Laptop,Electronics,1,646,646,Debit Card,Chicago,2023-12-16
+CUST0065,Headphones,Accessories,1,1514,1514,UPI,Los Angeles,2023-10-05
+CUST0009,Smartwatch,Accessories,2,309,618,Cash on Delivery,Phoenix,2023-04-25
+CUST0191,Printer,Office Supplies,1,1146,1146,UPI,New York,2023-07-15
+CUST0100,Printer,Office Supplies,3,740,2220,Cash on Delivery,New York,2023-01-07
+CUST0191,Camera,Electronics,1,1370,1370,Net Banking,Los Angeles,2023-11-21
+CUST0181,Smartwatch,Accessories,3,1219,3657,Cash on Delivery,Los Angeles,2023-04-10
+CUST0076,Monitor,Electronics,1,1498,1498,Credit Card,Los Angeles,2023-03-30
+CUST0189,Smartphone,Electronics,2,183,366,Net Banking,Chicago,2023-10-12
+CUST0068,Headphones,Accessories,1,1296,1296,UPI,New York,2023-06-19
+CUST0120,Headphones,Accessories,1,414,414,UPI,Phoenix,2023-01-27
+CUST0199,Camera,Electronics,2,1717,3434,Cash on Delivery,Phoenix,2023-07-03
+CUST0019,Smartwatch,Accessories,3,550,1650,Debit Card,Phoenix,2023-02-04
+CUST0130,Headphones,Accessories,2,1212,2424,Cash on Delivery,Houston,2023-02-17
+CUST0090,Tablet,Electronics,1,1458,1458,UPI,Chicago,2023-07-04
+CUST0076,Tablet,Electronics,3,1186,3558,Net Banking,Phoenix,2023-11-29
+CUST0003,Smartphone,Electronics,3,808,2424,Net Banking,Los Angeles,2023-11-25
+CUST0158,Tablet,Electronics,1,1497,1497,UPI,Houston,2023-02-28
+CUST0099,Camera,Electronics,3,1582,4746,UPI,New York,2023-09-22
+CUST0198,Smartwatch,Accessories,3,1744,5232,Cash on Delivery,Houston,2023-09-07
+CUST0012,Camera,Electronics,3,494,1482,UPI,Phoenix,2023-02-12
+CUST0025,Headphones,Accessories,3,1192,3576,Credit Card,New York,2023-04-18
+CUST0172,Tablet,Electronics,3,968,2904,Credit Card,Los Angeles,2023-10-03
+CUST0180,Printer,Office Supplies,3,1772,5316,Credit Card,Los Angeles,2023-01-13
+CUST0118,Smartwatch,Accessories,1,279,279,Credit Card,New York,2023-04-02
+CUST0065,Smartphone,Electronics,3,1782,5346,Debit Card,Chicago,2023-07-28
+CUST0100,Monitor,Electronics,3,928,2784,Net Banking,Chicago,2023-01-09
+CUST0100,Smartphone,Electronics,3,112,336,Cash on Delivery,New York,2023-10-27
+CUST0012,Smartphone,Electronics,2,2000,4000,Cash on Delivery,New York,2023-05-29
+CUST0176,Camera,Electronics,3,277,831,UPI,Houston,2023-07-15
+CUST0102,Laptop,Electronics,2,420,840,Cash on Delivery,Los Angeles,2023-03-11
+CUST0192,Printer,Office Supplies,3,704,2112,Debit Card,Chicago,2023-12-13
+CUST0187,Smartwatch,Accessories,1,1233,1233,Cash on Delivery,Los Angeles,2023-03-05
+CUST0011,Laptop,Electronics,3,1321,3963,Net Banking,Phoenix,2023-10-08
+CUST0022,Camera,Electronics,1,1632,1632,UPI,Los Angeles,2023-07-31
+CUST0166,Headphones,Accessories,1,476,476,Debit Card,Phoenix,2023-05-10
+CUST0050,Smartphone,Electronics,1,1474,1474,Cash on Delivery,New York,2023-10-09
+CUST0119,Smartphone,Electronics,2,1475,2950,Credit Card,Chicago,2023-02-20
+CUST0051,Monitor,Electronics,2,831,1662,Debit Card,Los Angeles,2023-02-21
+CUST0073,Smartphone,Electronics,1,750,750,Net Banking,Houston,2023-06-18
+CUST0158,Camera,Electronics,3,1296,3888,Debit Card,Phoenix,2023-10-18
+CUST0094,Smartwatch,Accessories,2,445,890,Credit Card,Chicago,2023-05-07
+CUST0057,Printer,Office Supplies,2,1820,3640,UPI,Los Angeles,2023-12-14
+CUST0188,Smartwatch,Accessories,2,1047,2094,Net Banking,Chicago,2023-06-06
+CUST0125,Smartphone,Electronics,1,1422,1422,Cash on Delivery,New York,2023-05-24
+CUST0036,Tablet,Electronics,2,1602,3204,Credit Card,New York,2023-01-10
+CUST0130,Laptop,Electronics,3,1285,3855,Net Banking,Phoenix,2023-04-19
+CUST0010,Camera,Electronics,3,1930,5790,Cash on Delivery,Houston,2023-12-01
+CUST0199,Headphones,Accessories,2,903,1806,Debit Card,Phoenix,2023-05-29
+CUST0035,Monitor,Electronics,3,1145,3435,Credit Card,Houston,2023-07-06
+CUST0129,Laptop,Electronics,3,589,1767,Cash on Delivery,Los Angeles,2023-09-21
+CUST0036,Monitor,Electronics,1,466,466,Cash on Delivery,Phoenix,2023-12-04
+CUST0038,Monitor,Electronics,2,182,364,Debit Card,Houston,2023-04-29
+CUST0017,Camera,Electronics,2,579,1158,Credit Card,Los Angeles,2023-09-23
+CUST0093,Printer,Office Supplies,2,1979,3958,Net Banking,New York,2023-01-21
+CUST0167,Smartwatch,Accessories,1,1541,1541,Cash on Delivery,Chicago,2023-05-15
+CUST0149,Headphones,Accessories,2,1438,2876,Net Banking,Chicago,2023-10-28
+CUST0168,Smartphone,Electronics,3,615,1845,Net Banking,Los Angeles,2023-09-22
+CUST0104,Smartwatch,Accessories,2,1097,2194,Net Banking,Phoenix,2023-01-04
+CUST0129,Headphones,Accessories,2,439,878,Debit Card,New York,2023-09-21
+CUST0165,Camera,Electronics,1,407,407,Debit Card,Los Angeles,2023-07-05
+CUST0155,Smartphone,Electronics,3,571,1713,Net Banking,Chicago,2023-02-28
+CUST0124,Monitor,Electronics,2,531,1062,Cash on Delivery,Los Angeles,2023-11-28
+CUST0106,Laptop,Electronics,1,188,188,Debit Card,Phoenix,2023-10-31
+CUST0042,Headphones,Accessories,3,1149,3447,Credit Card,Phoenix,2023-03-17
+CUST0015,Headphones,Accessories,2,1989,3978,Debit Card,Phoenix,2023-07-27
+CUST0154,Laptop,Electronics,3,1590,4770,UPI,New York,2023-04-21
+CUST0115,Monitor,Electronics,2,449,898,Debit Card,Houston,2023-11-04
+CUST0037,Headphones,Accessories,3,1450,4350,Cash on Delivery,Chicago,2023-03-27
+CUST0186,Smartwatch,Accessories,2,1321,2642,Cash on Delivery,New York,2023-04-28
+CUST0097,Printer,Office Supplies,1,322,322,Credit Card,Los Angeles,2023-09-25
+CUST0130,Printer,Office Supplies,1,1340,1340,Credit Card,Los Angeles,2023-09-01
+CUST0158,Laptop,Electronics,3,1130,3390,Credit Card,New York,2023-09-04
+CUST0169,Headphones,Accessories,3,1204,3612,Credit Card,Houston,2023-09-25
+CUST0108,Smartwatch,Accessories,1,1528,1528,Cash on Delivery,Houston,2023-04-28
+CUST0124,Printer,Office Supplies,2,1306,2612,Cash on Delivery,New York,2023-08-06
+CUST0035,Camera,Electronics,2,1668,3336,Debit Card,New York,2023-05-26
+CUST0154,Printer,Office Supplies,2,487,974,Credit Card,New York,2023-10-23
+CUST0134,Smartphone,Electronics,3,114,342,Net Banking,Los Angeles,2023-12-19
+CUST0081,Printer,Office Supplies,2,318,636,Debit Card,Houston,2023-11-30
+CUST0150,Camera,Electronics,2,1850,3700,Cash on Delivery,Houston,2023-10-17
+CUST0094,Camera,Electronics,3,913,2739,Debit Card,Houston,2023-10-10
+CUST0143,Monitor,Electronics,1,858,858,Cash on Delivery,Phoenix,2023-09-05
+CUST0065,Camera,Electronics,3,805,2415,Net Banking,Los Angeles,2023-12-04
+CUST0031,Tablet,Electronics,2,1703,3406,Debit Card,New York,2023-04-20
+CUST0131,Printer,Office Supplies,2,1740,3480,Cash on Delivery,Phoenix,2023-12-23
+CUST0176,Laptop,Electronics,1,896,896,Credit Card,New York,2023-03-16
+CUST0121,Printer,Office Supplies,1,231,231,UPI,Los Angeles,2023-07-09
+CUST0021,Laptop,Electronics,3,887,2661,Net Banking,Phoenix,2023-12-02
+CUST0134,Camera,Electronics,3,1323,3969,Credit Card,Los Angeles,2023-11-24
+CUST0127,Monitor,Electronics,1,513,513,Cash on Delivery,Chicago,2023-04-10
+CUST0009,Tablet,Electronics,3,447,1341,Credit Card,Chicago,2023-05-03
+CUST0168,Laptop,Electronics,1,277,277,UPI,Houston,2023-06-30
+CUST0172,Printer,Office Supplies,2,1300,2600,Debit Card,Phoenix,2023-01-08
+CUST0189,Smartphone,Electronics,1,1225,1225,UPI,Phoenix,2023-10-26
+CUST0090,Smartwatch,Accessories,2,563,1126,Cash on Delivery,Los Angeles,2023-08-21
+CUST0104,Laptop,Electronics,2,458,916,Net Banking,Phoenix,2023-02-24
+CUST0144,Smartphone,Electronics,3,702,2106,UPI,New York,2023-09-20
+CUST0066,Camera,Electronics,3,1006,3018,Net Banking,Phoenix,2023-09-05
+CUST0198,Tablet,Electronics,2,1688,3376,Net Banking,Houston,2023-10-28
+CUST0008,Monitor,Electronics,1,628,628,Credit Card,Houston,2023-11-21
+CUST0057,Tablet,Electronics,2,944,1888,UPI,Phoenix,2023-10-02
+CUST0003,Camera,Electronics,1,688,688,Credit Card,Houston,2023-12-11
+CUST0192,Smartwatch,Accessories,1,1235,1235,Debit Card,Houston,2023-06-10
+CUST0091,Tablet,Electronics,3,651,1953,Debit Card,Los Angeles,2023-09-13
+CUST0189,Tablet,Electronics,1,1606,1606,Debit Card,Chicago,2023-04-16
+CUST0059,Tablet,Electronics,1,1812,1812,Cash on Delivery,Chicago,2023-03-21
+CUST0200,Smartphone,Electronics,1,1984,1984,Credit Card,Houston,2023-11-11
+CUST0002,Laptop,Electronics,2,860,1720,Cash on Delivery,Chicago,2023-09-10
+CUST0148,Camera,Electronics,2,474,948,Cash on Delivery,Chicago,2023-07-23
+CUST0057,Headphones,Accessories,1,1176,1176,Net Banking,Houston,2023-10-04
+CUST0009,Smartwatch,Accessories,2,1862,3724,Debit Card,Houston,2023-03-03
+CUST0179,Monitor,Electronics,2,1511,3022,Credit Card,New York,2023-12-12
+CUST0054,Printer,Office Supplies,3,306,918,UPI,Chicago,2023-11-10
+CUST0067,Headphones,Accessories,3,638,1914,Debit Card,Chicago,2023-08-30
+CUST0157,Smartwatch,Accessories,2,476,952,Net Banking,Houston,2023-04-18
+CUST0108,Smartwatch,Accessories,2,1849,3698,Net Banking,Chicago,2023-08-19
+CUST0047,Headphones,Accessories,3,1504,4512,Debit Card,New York,2023-05-19
+CUST0061,Printer,Office Supplies,2,501,1002,Debit Card,Los Angeles,2023-08-31
+CUST0003,Headphones,Accessories,2,1123,2246,Debit Card,Phoenix,2023-10-01
+CUST0185,Smartwatch,Accessories,2,714,1428,UPI,Phoenix,2023-10-18
+CUST0013,Printer,Office Supplies,1,1514,1514,Debit Card,New York,2023-04-21
+CUST0066,Monitor,Electronics,3,297,891,Net Banking,Chicago,2023-05-14
+CUST0093,Smartwatch,Accessories,3,1241,3723,UPI,Chicago,2023-01-11
+CUST0106,Smartphone,Electronics,2,1876,3752,Cash on Delivery,Los Angeles,2023-10-23
+CUST0148,Headphones,Accessories,2,827,1654,UPI,Phoenix,2023-09-07
+CUST0199,Monitor,Electronics,1,880,880,Cash on Delivery,Chicago,2023-08-26
+CUST0162,Headphones,Accessories,1,1411,1411,UPI,Houston,2023-11-20
+CUST0157,Printer,Office Supplies,1,262,262,Debit Card,Chicago,2023-04-27
+CUST0081,Smartwatch,Accessories,3,696,2088,UPI,Phoenix,2023-11-27
+CUST0102,Camera,Electronics,2,1699,3398,UPI,Phoenix,2023-09-24
+CUST0116,Printer,Office Supplies,1,476,476,Credit Card,Los Angeles,2023-05-01
+CUST0170,Camera,Electronics,3,1535,4605,Credit Card,Los Angeles,2023-03-27
+CUST0102,Smartphone,Electronics,1,230,230,Net Banking,Phoenix,2023-01-28
+CUST0007,Printer,Office Supplies,3,1666,4998,Credit Card,New York,2023-05-15
+CUST0159,Headphones,Accessories,1,1441,1441,Net Banking,Chicago,2023-04-28
+CUST0064,Camera,Electronics,2,1383,2766,Debit Card,Los Angeles,2023-09-27
+CUST0044,Laptop,Electronics,1,1458,1458,UPI,Chicago,2023-09-01
+CUST0120,Camera,Electronics,3,1011,3033,Debit Card,Phoenix,2023-04-01
+CUST0152,Monitor,Electronics,3,1633,4899,Cash on Delivery,Houston,2023-09-26
+CUST0164,Camera,Electronics,2,1086,2172,Cash on Delivery,Los Angeles,2023-02-15
+CUST0114,Camera,Electronics,2,944,1888,UPI,Los Angeles,2023-06-05
+CUST0003,Laptop,Electronics,3,1769,5307,Debit Card,Chicago,2023-05-27
+CUST0121,Laptop,Electronics,3,1988,5964,Net Banking,Houston,2023-06-03
+CUST0003,Printer,Office Supplies,2,1322,2644,Debit Card,New York,2023-10-08
+CUST0096,Tablet,Electronics,2,1906,3812,Cash on Delivery,Houston,2023-07-22
+CUST0064,Headphones,Accessories,3,1609,4827,Net Banking,Houston,2023-04-23
+CUST0068,Smartphone,Electronics,2,1380,2760,Debit Card,Phoenix,2023-11-10
+CUST0178,Camera,Electronics,2,1428,2856,Cash on Delivery,Chicago,2023-07-31
+CUST0049,Smartphone,Electronics,1,379,379,UPI,New York,2023-11-23
+CUST0117,Monitor,Electronics,2,1534,3068,Cash on Delivery,Houston,2023-04-07
+CUST0083,Laptop,Electronics,1,201,201,Cash on Delivery,New York,2023-04-06
+CUST0027,Camera,Electronics,2,356,712,Net Banking,New York,2023-04-30
+CUST0024,Headphones,Accessories,1,1110,1110,Debit Card,Chicago,2023-08-04
+CUST0080,Monitor,Electronics,2,1049,2098,Credit Card,Chicago,2023-02-11
+CUST0193,Headphones,Accessories,1,645,645,Net Banking,New York,2023-10-06
+CUST0121,Headphones,Accessories,1,1934,1934,UPI,Houston,2023-01-07
+CUST0032,Tablet,Electronics,2,1679,3358,Net Banking,Los Angeles,2023-01-18
+CUST0051,Monitor,Electronics,3,1678,5034,Credit Card,Phoenix,2023-12-07
+CUST0054,Monitor,Electronics,2,1495,2990,UPI,Chicago,2023-03-23
+CUST0162,Laptop,Electronics,3,1225,3675,Cash on Delivery,New York,2023-05-10
+CUST0124,Camera,Electronics,1,838,838,Credit Card,Los Angeles,2023-02-27
+CUST0061,Printer,Office Supplies,2,130,260,Debit Card,Chicago,2023-10-27
+CUST0031,Printer,Office Supplies,1,118,118,Credit Card,Phoenix,2023-12-20
+CUST0122,Headphones,Accessories,2,1678,3356,Credit Card,Los Angeles,2023-03-22
+CUST0128,Smartphone,Electronics,3,1366,4098,UPI,New York,2023-01-31
+CUST0092,Headphones,Accessories,3,1198,3594,Credit Card,Los Angeles,2023-09-07
+CUST0060,Smartwatch,Accessories,3,1714,5142,UPI,Houston,2023-04-09
+CUST0006,Printer,Office Supplies,2,1583,3166,Debit Card,Chicago,2023-01-21
+CUST0125,Monitor,Electronics,3,703,2109,Cash on Delivery,Houston,2023-04-08
+CUST0146,Headphones,Accessories,3,812,2436,UPI,Houston,2023-05-21
+CUST0154,Headphones,Accessories,1,1187,1187,Debit Card,Houston,2023-06-01
+CUST0068,Smartwatch,Accessories,2,101,202,Cash on Delivery,Houston,2023-04-05
+CUST0005,Smartwatch,Accessories,3,589,1767,UPI,New York,2023-12-04
+CUST0138,Printer,Office Supplies,1,1173,1173,Net Banking,Phoenix,2023-03-20
+CUST0157,Camera,Electronics,2,939,1878,UPI,New York,2023-02-19
+CUST0134,Smartphone,Electronics,1,1810,1810,Debit Card,Los Angeles,2023-01-17
+CUST0052,Smartphone,Electronics,2,492,984,Credit Card,New York,2023-10-20
+CUST0165,Printer,Office Supplies,3,1103,3309,Cash on Delivery,Phoenix,2023-12-26
+CUST0152,Camera,Electronics,1,850,850,Debit Card,Phoenix,2023-02-06
+CUST0004,Tablet,Electronics,3,1106,3318,Credit Card,Houston,2023-11-24
+CUST0016,Smartwatch,Accessories,3,1622,4866,Net Banking,Chicago,2023-12-29
+CUST0015,Camera,Electronics,3,183,549,Credit Card,Chicago,2023-02-09
+CUST0056,Smartphone,Electronics,1,1585,1585,Debit Card,Phoenix,2023-07-17
+CUST0049,Tablet,Electronics,3,1445,4335,Debit Card,Phoenix,2023-11-17
+CUST0046,Printer,Office Supplies,3,316,948,Cash on Delivery,Chicago,2023-12-12
+CUST0118,Printer,Office Supplies,1,441,441,Debit Card,Phoenix,2023-07-25
+CUST0130,Smartwatch,Accessories,3,423,1269,Cash on Delivery,Phoenix,2023-08-15
+CUST0091,Smartwatch,Accessories,3,764,2292,UPI,Houston,2023-11-21
+CUST0111,Smartwatch,Accessories,3,592,1776,Cash on Delivery,Phoenix,2023-04-20
+CUST0097,Camera,Electronics,2,1026,2052,Net Banking,Houston,2023-01-01
+CUST0186,Laptop,Electronics,2,1320,2640,Credit Card,Phoenix,2023-03-11
+CUST0078,Laptop,Electronics,2,554,1108,Debit Card,Chicago,2023-01-12
+CUST0198,Camera,Electronics,3,1147,3441,Cash on Delivery,Phoenix,2023-10-20
+CUST0040,Smartphone,Electronics,1,1042,1042,UPI,Los Angeles,2023-03-12
+CUST0068,Smartwatch,Accessories,3,611,1833,Debit Card,Chicago,2023-06-03
+CUST0024,Printer,Office Supplies,3,1979,5937,Debit Card,New York,2023-06-16
+CUST0124,Headphones,Accessories,2,1791,3582,Cash on Delivery,New York,2023-11-01
+CUST0165,Camera,Electronics,1,1596,1596,Cash on Delivery,Houston,2023-02-10
+CUST0200,Laptop,Electronics,2,812,1624,Net Banking,Houston,2023-03-03
+CUST0198,Tablet,Electronics,3,1436,4308,Cash on Delivery,New York,2023-11-21
+CUST0200,Printer,Office Supplies,1,724,724,Cash on Delivery,New York,2023-06-13
+CUST0139,Headphones,Accessories,2,1128,2256,Debit Card,Los Angeles,2023-01-26
+CUST0173,Printer,Office Supplies,2,1641,3282,Cash on Delivery,Phoenix,2023-09-16
+CUST0024,Tablet,Electronics,2,693,1386,Net Banking,Los Angeles,2023-03-09
+CUST0087,Smartphone,Electronics,2,1270,2540,Credit Card,Phoenix,2023-07-24
+CUST0068,Smartphone,Electronics,2,1127,2254,Net Banking,Los Angeles,2023-03-11
+CUST0124,Tablet,Electronics,2,909,1818,Cash on Delivery,Los Angeles,2023-10-15
+CUST0158,Tablet,Electronics,1,246,246,UPI,Houston,2023-06-15
+CUST0176,Smartphone,Electronics,1,1475,1475,Net Banking,Houston,2023-07-07
+CUST0090,Tablet,Electronics,2,805,1610,Cash on Delivery,New York,2023-06-06
+CUST0044,Smartwatch,Accessories,3,1782,5346,Net Banking,Phoenix,2023-03-16
+CUST0113,Laptop,Electronics,1,508,508,UPI,Los Angeles,2023-02-13
+CUST0029,Laptop,Electronics,1,1371,1371,Debit Card,Chicago,2023-01-08
+CUST0088,Smartphone,Electronics,2,1021,2042,Net Banking,New York,2023-06-19
+CUST0054,Tablet,Electronics,1,1219,1219,Cash on Delivery,Chicago,2023-10-08
+CUST0124,Headphones,Accessories,3,1531,4593,Credit Card,Houston,2023-10-26
+CUST0170,Laptop,Electronics,2,448,896,Credit Card,Chicago,2023-04-13
+CUST0179,Camera,Electronics,1,1052,1052,Credit Card,New York,2023-07-18
+CUST0170,Camera,Electronics,3,1845,5535,UPI,New York,2023-01-10
+CUST0075,Printer,Office Supplies,1,879,879,Cash on Delivery,New York,2023-06-11
+CUST0125,Smartphone,Electronics,1,507,507,Cash on Delivery,Houston,2023-10-15
+CUST0183,Laptop,Electronics,1,606,606,Cash on Delivery,Chicago,2023-06-20
+CUST0126,Printer,Office Supplies,3,421,1263,Credit Card,Chicago,2023-12-17
+CUST0091,Smartwatch,Accessories,3,719,2157,Debit Card,Phoenix,2023-05-22
+CUST0016,Camera,Electronics,2,1923,3846,Credit Card,Phoenix,2023-05-24
+CUST0058,Headphones,Accessories,2,1937,3874,Net Banking,Los Angeles,2023-02-14
+CUST0187,Printer,Office Supplies,3,1488,4464,Cash on Delivery,Los Angeles,2023-08-02
+CUST0062,Headphones,Accessories,2,739,1478,Cash on Delivery,Chicago,2023-08-18
+CUST0139,Headphones,Accessories,1,1436,1436,Debit Card,Phoenix,2023-10-05
+CUST0176,Tablet,Electronics,1,732,732,Cash on Delivery,Los Angeles,2023-08-09
+CUST0198,Headphones,Accessories,3,1256,3768,Debit Card,Chicago,2023-02-04
+CUST0143,Smartphone,Electronics,1,750,750,Debit Card,New York,2023-06-13
+CUST0106,Printer,Office Supplies,2,1007,2014,UPI,Los Angeles,2023-04-07
+CUST0028,Headphones,Accessories,1,153,153,Cash on Delivery,Phoenix,2023-05-17
+CUST0156,Tablet,Electronics,3,575,1725,Debit Card,New York,2023-07-03
+CUST0021,Monitor,Electronics,1,1128,1128,Cash on Delivery,Houston,2023-12-31
+CUST0167,Smartwatch,Accessories,1,1845,1845,Net Banking,Houston,2023-08-31
+CUST0036,Headphones,Accessories,1,563,563,Credit Card,Houston,2023-01-08
+CUST0070,Printer,Office Supplies,1,1620,1620,Debit Card,Los Angeles,2023-02-03
+CUST0046,Monitor,Electronics,3,1103,3309,UPI,Houston,2023-05-07
+CUST0110,Printer,Office Supplies,1,1345,1345,Net Banking,Chicago,2023-07-21
+CUST0157,Laptop,Electronics,3,323,969,Net Banking,Houston,2023-01-22
+CUST0063,Printer,Office Supplies,3,180,540,Cash on Delivery,Houston,2023-09-22
+CUST0196,Laptop,Electronics,1,696,696,Net Banking,Houston,2023-06-05
+CUST0199,Camera,Electronics,2,440,880,Net Banking,Chicago,2023-11-10
+CUST0014,Headphones,Accessories,2,1799,3598,Net Banking,New York,2023-09-14
+CUST0029,Headphones,Accessories,3,1931,5793,Cash on Delivery,Los Angeles,2023-07-21
+CUST0106,Smartwatch,Accessories,2,151,302,Debit Card,Houston,2023-10-30
+CUST0183,Tablet,Electronics,2,284,568,UPI,Chicago,2023-12-21
+CUST0167,Headphones,Accessories,3,1601,4803,Credit Card,New York,2023-02-28
+CUST0181,Monitor,Electronics,3,843,2529,Credit Card,Phoenix,2023-12-29
+CUST0099,Headphones,Accessories,2,1227,2454,Net Banking,New York,2023-03-29
+CUST0086,Headphones,Accessories,1,1879,1879,Debit Card,Los Angeles,2023-12-31
+CUST0014,Printer,Office Supplies,2,733,1466,Net Banking,Chicago,2023-11-17
+CUST0047,Smartphone,Electronics,1,515,515,Credit Card,Phoenix,2023-05-10
+CUST0004,Monitor,Electronics,2,1851,3702,Net Banking,Phoenix,2023-01-03
+CUST0156,Monitor,Electronics,1,544,544,Cash on Delivery,Houston,2023-08-21
+CUST0105,Monitor,Electronics,1,1331,1331,Cash on Delivery,New York,2023-05-06
+CUST0141,Camera,Electronics,3,1387,4161,Cash on Delivery,Los Angeles,2023-01-26
+CUST0048,Headphones,Accessories,1,1437,1437,UPI,New York,2023-03-16
+CUST0009,Camera,Electronics,2,1984,3968,Credit Card,New York,2023-02-25
+CUST0107,Headphones,Accessories,1,1476,1476,UPI,Phoenix,2023-12-05
+CUST0178,Headphones,Accessories,2,1634,3268,Cash on Delivery,Chicago,2023-01-19
+CUST0024,Camera,Electronics,2,854,1708,Net Banking,New York,2023-08-07
+CUST0141,Smartphone,Electronics,2,1064,2128,Debit Card,New York,2023-12-22
+CUST0071,Smartwatch,Accessories,3,947,2841,Cash on Delivery,Los Angeles,2023-12-23
+CUST0054,Laptop,Electronics,1,1270,1270,Cash on Delivery,New York,2023-09-05
+CUST0186,Camera,Electronics,2,1346,2692,UPI,Chicago,2023-09-27
+CUST0148,Smartwatch,Accessories,1,1358,1358,Cash on Delivery,Houston,2023-09-24
+CUST0187,Monitor,Electronics,2,1754,3508,Debit Card,Phoenix,2023-04-30
+CUST0182,Camera,Electronics,1,103,103,Credit Card,New York,2023-08-27
+CUST0161,Smartphone,Electronics,3,1836,5508,Debit Card,Phoenix,2023-08-01
+CUST0106,Laptop,Electronics,2,816,1632,Cash on Delivery,Los Angeles,2023-01-06
+CUST0164,Tablet,Electronics,3,676,2028,UPI,New York,2023-06-07
+CUST0077,Smartwatch,Accessories,1,333,333,UPI,Chicago,2023-07-22
+CUST0186,Laptop,Electronics,1,497,497,UPI,Chicago,2023-12-11
+CUST0123,Monitor,Electronics,1,1422,1422,Debit Card,Houston,2023-03-21
+CUST0161,Monitor,Electronics,3,1934,5802,UPI,Houston,2023-07-31
+CUST0191,Laptop,Electronics,3,713,2139,Cash on Delivery,Chicago,2023-10-12
+CUST0138,Laptop,Electronics,1,1282,1282,UPI,Chicago,2023-02-03
+CUST0039,Camera,Electronics,1,794,794,Net Banking,Phoenix,2023-03-26
+CUST0147,Printer,Office Supplies,1,1318,1318,Credit Card,Chicago,2023-12-28
+CUST0081,Laptop,Electronics,2,947,1894,Credit Card,Houston,2023-05-02
+CUST0096,Monitor,Electronics,2,542,1084,Cash on Delivery,Chicago,2023-03-31
+CUST0029,Smartwatch,Accessories,1,1692,1692,Debit Card,New York,2023-08-16
+CUST0130,Laptop,Electronics,2,1953,3906,Cash on Delivery,Los Angeles,2023-04-08
+CUST0088,Monitor,Electronics,3,1889,5667,Cash on Delivery,Chicago,2023-06-17
+CUST0037,Smartphone,Electronics,3,1485,4455,Debit Card,Los Angeles,2023-01-19
+CUST0118,Printer,Office Supplies,3,1871,5613,Cash on Delivery,New York,2023-01-03
+CUST0080,Laptop,Electronics,3,1836,5508,Cash on Delivery,New York,2023-06-20
+CUST0120,Laptop,Electronics,1,1166,1166,UPI,New York,2023-10-23
+CUST0195,Camera,Electronics,3,1927,5781,Debit Card,Chicago,2023-04-13
+CUST0050,Camera,Electronics,2,1190,2380,UPI,Houston,2023-12-10
+CUST0031,Camera,Electronics,1,422,422,UPI,New York,2023-01-08
+CUST0160,Smartphone,Electronics,1,1211,1211,UPI,Phoenix,2023-06-13
+CUST0070,Headphones,Accessories,3,1746,5238,UPI,Phoenix,2023-05-06
+CUST0044,Smartphone,Electronics,2,1355,2710,UPI,Phoenix,2023-08-16
+CUST0013,Headphones,Accessories,1,1064,1064,Credit Card,New York,2023-07-16
